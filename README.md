@@ -197,8 +197,6 @@ Las doce figuras de `figuras_informe_investigacion/` llevan la numeración del i
 
 Las figuras 2 y 6 resumen la matriz normativa y la evaluación de herramientas, cuyos datos no están en este repositorio. Las demás son esquemas conceptuales o de procedimiento.
 
-Las figuras 1, 3 y 8 corresponden a una versión anterior a la 9 del informe. En la 3 y la 8 solo cambia la tipografía; en la figura 1, además, los números de sección remiten a la estructura anterior.
-
 ## Limitaciones
 
 - Los quince jueces proceden de un mismo proveedor y comparten gran parte de su entrenamiento. No equivalen a quince opiniones independientes, y es probable que W esté sobrestimado.
