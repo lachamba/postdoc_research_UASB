@@ -1,0 +1,77 @@
+{
+ "juez": "E5-O",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El expediente documenta que ni la LOES, ni el RRA del CES, ni el CACES, ni el reglamento de la IES-R mencionan la IA, y que la Estrategia nacional asigna a las IES protocolos de supervisión algorítmica. El problema es real, aunque la magnitud del uso estudiantil se afirma sin datos; convendría matizarlo en la redacción."
+  },
+  "P2": {
+   "puntuacion": 3,
+   "justificacion": "Las cuatro categorías son proporcionadas, pero la asignación de usos es «propuesta, no verificada» y clasifica por tarea, mientras que los perfiles clasifican por insumo. Exigiría añadir el tipo de dato (publicado, inédito, personal, sensible) como segundo criterio que eleve automáticamente el nivel, e incluir las decisiones automatizadas o el perfilado de estudiantes."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La demarcación es clara y útil: el nivel formativo acredita aprendizaje supervisado y el científico, reproducibilidad (AO-09). Bastaría aclarar en la redacción que el régimen de datos es común a ambos niveles, porque depende del insumo y no del rol."
+  },
+  "P4": {
+   "puntuacion": 3,
+   "justificacion": "El núcleo prohibido es correcto, pero el texto habla de «cinco usos» y la tabla enumera siete. Además, la prohibición sobre datos personales exige que falten «base de legitimación y evaluación de impacto», conjunción ambigua: debe prohibirse si falta cualquiera de los requisitos aplicables. Exigiría corregir ambos puntos, añadir la introducción de datos sensibles o de material confidencial de terceros y distinguir la infracción de datos del fraude académico del Art. 38, que tienen regímenes distintos."
+  },
+  "C1": {
+   "puntuacion": 3,
+   "justificacion": "La secuencia general es lógica, pero el control de protección de datos aparece en F4, cuando los datos ya se recogen, y no hay en F3 un hito de aprobación ética. Exigiría trasladar a F3 la base de legitimación, la evaluación de impacto y el dictamen del comité de ética como condición para abrir F4, y dejar en F4 solo el control de cumplimiento."
+  },
+  "C2": {
+   "puntuacion": 3,
+   "justificacion": "F7 se rotula over-the-loop, pero el tutor valida antes de autorizar la sustentación y 11 verificaciones son bloqueantes, lo que funcionalmente es control in-the-loop. F4 asigna el over-the-loop a un CEIA no constituido y los flujos W1-W6 no muestran modo por paso, pese a AO-10. Exigiría definir operativamente cada modo, reclasificar F7 y publicar la asignación por paso de los flujos."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "V-4 está bien situada, pero diez de los once puntos los valida el propio investigador, sin independencia, y V-10 solo revisa una submuestra aunque RS4 declara indelegable la decisión de cribado. En W1, W2, W5 y W6 no hay un punto que verifique la naturaleza del insumo antes de introducirlo. Exigiría una compuerta de insumo común a todos los flujos, un segundo validador en los puntos de riesgo alto y decisión humana sobre todos los registros en V-10."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts permite reconstruir la interacción, pero el propio expediente admite que no acredita que la verificación ocurriera. El plazo, el responsable y el soporte de conservación en el nivel formativo quedan como ajuste propuesto (AO-03), y el muestreo del tutor (20 %) no es bloqueante. Exigiría fijar esa política, un acta breve de muestreo o defensa oral de la verificación, y la seudonimización de los prompts antes de anexarlos."
+  },
+  "S1": {
+   "puntuacion": 4,
+   "justificacion": "El anclaje en el Art. 31 para la investigación formativa y en el Art. 38 para la honestidad académica es razonable y no se aprecia incompatibilidad. Convendría reproducir o parafrasear el contenido del Art. 31, porque el expediente solo lo invoca y no permite contrastarlo directamente."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "El modelo reduce casi toda la LOPDP al Art. 42 y le atribuye la intervención humana frente a decisiones automatizadas, que corresponde al derecho regulado en el Art. 20; por ello tampoco es cierto que el 42 sea la «única disposición» pertinente. Faltan información al titular, minimización, datos sensibles, encargado del tratamiento, transferencias internacionales a proveedores extranjeros, seguridad, notificación de vulneraciones, derechos y delegado de protección de datos; tampoco se trata la propia Red de Prompts como tratamiento de datos. El supuesto que activa la evaluación es incoherente (F4: «perfilado»; C8: «perfilado o datos personales») y no se ha realizado ninguna. Exigiría una matriz LOPDP completa y la evaluación previa a la adopción."
+  },
+  "S3": {
+   "puntuacion": 3,
+   "justificacion": "Los trece campos cubren herramienta, propósito, verificación, responsabilidad y no autoría, y superan en detalle lo que suele pedir una revista. Sin embargo, V9 y C13 obligan a ubicar la declaración en metodología, mientras que Elsevier pide una declaración propia en el manuscrito, y el expediente no incluye un cotejo campo a exigencia. Exigiría esa tabla, una versión breve exportable en el formato de la revista y someter las imágenes explicativas a la política vigente de cada editorial."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente no vincula ninguna evidencia del protocolo con criterios, indicadores o estándares del CACES; solo afirma que sus modelos no mencionan la IA. La utilidad es plausible, no demostrada. Exigiría una matriz evidencia-indicador del modelo de evaluación vigente, con responsable, periodicidad y datos agregados o anonimizados."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "De 13 elementos, 5 son de aplicación directa, 5 requieren instructivo y solo 1 exige reforma. Pero esa reforma, tipificar el uso no declarado, sostiene el efecto sancionador, y bloquear la sustentación con 11 requisitos necesita base normativa. Exigiría un plan en dos etapas: instructivo sin efectos sancionadores nuevos y, después, reforma con debido proceso y decisión sobre si la rúbrica califica."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga no se ha medido y es alta: acuerdo, actas, muestreo del 20 %, nueve verificaciones, rúbrica de ocho criterios y dieciséis cotejos, además del juicio sobre LOPDP, que no es competencia propia de un tutor. Exigiría pilotar y medir horas por trabajo, fusionar V1-V9 con la lista de cotejo, reconocer la carga en el distributivo y trasladar la revisión de datos al delegado de protección de datos."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "La contratabilidad desde Ecuador se verificó en una sola de nueve herramientas y no se aportan costos ni licencias. Cuatro de las seis activan K1, no hay herramienta para análisis de datos y la redacción no es evaluable, aunque F5 y F6 prevén asistencia. Además, AO-06 impide declarar admisible una herramienta cuyo tratamiento dependa de un plan de pago. Exigiría verificar contratación, encargo de tratamiento y transferencia internacional por herramienta, y evaluar alternativas locales o institucionales para F5 y F6."
+  },
+  "I4": {
+   "puntuacion": 3,
+   "justificacion": "Existe un comité de ética de investigación en seres humanos con competencia sobre el uso de información de personas, base aprovechable, pero su reglamento no menciona la IA y el CEIA no está constituido. Exigiría una resolución que asigne a ese comité los proyectos con personas o datos personales, incorpore pericia en IA y articule su actuación con el delegado de protección de datos, y que designe instancia para los usos sin sujetos humanos."
+  }
+ },
+ "abiertas": {
+  "A1": "No considero pertinente clasificar el riesgo solo por tarea: en la universidad pública el daño depende sobre todo del dato introducido y de las consecuencias para el estudiante. Tampoco lo es remitir toda conducta inaceptable al fraude académico, porque una infracción de protección de datos puede ser no dolosa e involucra también la responsabilidad de la institución. Debe corregirse además la discrepancia entre los «cinco usos» anunciados y los siete enumerados.",
+  "A2": "Detecto seis problemas. 1) F4 controla la licitud cuando la recolección ya comenzó; debe hacerse en F3. 2) F7 se declara over-the-loop pero es un control bloqueante. 3) F4 depende de un CEIA inexistente. 4) F5 y F6 prevén asistencia de IA, pero T3 no tiene herramienta admisible, T5 no es evaluable y el perfil P-A prohíbe introducir el borrador en cuatro herramientas aunque lo señala como insumo característico de F6. 5) RS9 excluye la IA del reporte sin explicar su relación con W6, que asiste la redacción. 6) AO-15 habla de un «décimo campo» cuando la guía tiene trece, y los códigos C y V se repiten en instrumentos distintos. Falta una compuerta única que clasifique el insumo antes de cualquier interacción.",
+  "A3": "La LOPDP está insuficientemente cubierta. La contrastaría, según mi conocimiento de la ley y sin haber consultado su texto para este juicio, con el Art. 7 (tratamiento legítimo) y el 8 (consentimiento), el 10 (principios, entre ellos minimización y conservación), el 12 (información), el 20 (decisiones basadas en valoraciones automatizadas), los Arts. 25 y 26 (categorías especiales y datos sensibles), el régimen del encargado, el de seguridad y notificación de vulneraciones, el 42 (evaluación de impacto), el 48 (delegado de protección de datos) y los Arts. 55 y siguientes (transferencias internacionales). El consentimiento para investigar no equivale a autorizar el envío de los datos a un proveedor de IA. También faltan el cotejo con los indicadores del CACES y la correspondencia campo a campo con COPE y Elsevier.",
+  "A4": "Impediría la adopción la falta conjunta de evaluación de impacto, contratación institucional verificada y órgano competente. Harían falta: a) evaluación de impacto aprobada por la institución como responsable, con intervención del delegado de protección de datos; b) resolución del órgano colegiado superior que asigne competencias al comité existente; c) instructivo que regule acuerdo, declaración, conservación y supresión; d) contratos con cláusulas de encargo, no entrenamiento y transferencia internacional; e) reconocimiento de horas al tutor tras un piloto; y f) reforma disciplinaria para tipificar el uso no declarado.",
+  "A5": "Principal fortaleza: la honestidad y trazabilidad del diseño, que declara sus límites, separa lo verificado de lo propuesto y detiene el análisis de datos en V-4 cuando no hay herramienta admisible. Principal limitación: acredita que existe un registro, no que hubo supervisión humana efectiva, y lo hace sin piloto y con un tratamiento de la LOPDP reducido casi por completo a la evaluación de impacto.",
+  "A6": "Eliminaría la lista V1-V9 como instrumento separado e integraría sus comprobaciones no repetidas en la lista de cotejo previa a la sustentación. Ambas se solapan en declaración, referencias, datos personales, no autoría y usos inaceptables; la duplicación aumenta la carga del tutor y favorece un cumplimiento formal sin mejorar la protección ni la verificación real."
+ }
+}

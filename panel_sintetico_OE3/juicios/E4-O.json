@@ -1,0 +1,77 @@
+{
+ "juez": "E4-O",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El problema (uso ya extendido de IA en titulación y en producción científica sin reglas de admisibilidad, verificación ni evidencia) es real y el vacío normativo está documentado con 169 determinaciones. Convendría redactar con más cautela la extensión del uso, que se afirma sin datos de estudiantes ni de la IES-R."
+  },
+  "P2": {
+   "puntuacion": 3,
+   "justificacion": "Los cuatro niveles son comprensibles y proceden de una fuente verificada, pero la asignación de usos es propuesta sin respaldo y la frontera entre reformulación (limitado), corrección con cambio de contenido (limitado) y corrección gramatical (mínimo) queda al criterio del declarante. Exigiría reglas de decisión con ejemplos límite por fase y clasificar por efecto sobre el contenido, no solo por nombre de la tarea."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La demarcación (aprendizaje supervisado frente a reproducibilidad) está justificada y se traduce en plantillas y exigencias distintas. Basta incorporar al cuerpo del modelo la formulación que hoy figura como ajuste AO-09 y aclarar qué régimen rige cuando un trabajo de titulación se convierte en artículo."
+  },
+  "P4": {
+   "puntuacion": 3,
+   "justificacion": "El núcleo prohibido (fabricación de datos, autoría encargada, conclusiones delegadas, manipulación de imágenes primarias) coincide con la buena práctica editorial. Pero el texto habla de «cinco usos» y la tabla enumera siete, y mezcla fraude con infracciones de protección de datos que no son por sí deshonestidad académica. Exigiría cerrar la lista, definir «delegar» de modo comprobable y separar la consecuencia: fraude, incumplimiento de datos o falta subsanable."
+  },
+  "C1": {
+   "puntuacion": 4,
+   "justificacion": "La secuencia F0-F7 sigue el ciclo de investigación, con objeto, decisión y evidencia propios por fase. Solo pediría explicitar que admite iteración (volver de F5 a F2 o F3) y que la declaración se alimenta durante todo el proceso, no solo en F7."
+  },
+  "C2": {
+   "puntuacion": 3,
+   "justificacion": "F7 se rotula over-the-loop aunque el tutor ejerce ahí una autorización previa y bloqueante; F4 asigna over-the-loop a un comité de IA no constituido; y los flujos W1-W6 no muestran modo por paso, pese a que AO-10 lo exige. Exigiría definir operativamente cada modo, corregir F7 y F4 y añadir la columna de modo a los 29 pasos."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "Los puntos V-1 a V-11 se sitúan en riesgos reales y V-4 es una compuerta honesta. Sin embargo, en diez de los once valida el propio investigador, el muestreo del 20 % del tutor (C5) no es bloqueante y no hay autorización ética exigida antes de recolectar datos. Exigiría un validador distinto del ejecutor en V-3, V-5 y V-11, C5 bloqueante y un control ético entre F3 y F4."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts, el vocabulario DF-1 a DF-7, las versiones y los scripts permiten reconstruir la interacción, pero el propio expediente admite que no acreditan que la verificación ocurriera, y los plazos, soporte y responsable de conservación siguen siendo un ajuste (AO-03). Exigiría fijarlos en el nivel formativo y añadir evidencia sustantiva mínima: pasaje fuente localizado por referencia muestreada y preguntas de comprobación en la defensa."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El anclaje en el Art. 31 es razonable y no se aprecia incompatibilidad. El problema es el Art. 38: se cita el 38.d como si alcanzara a un tercero «artificial», mientras se afirma que el RRA no menciona la IA y que el uso no declarado exige tipificación. Exigiría presentar esa lectura como interpretación, no como texto, y supeditar la sanción a la tipificación y al debido proceso."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "La prohibición de introducir datos sin base es correcta, pero no existe ninguna evaluación de impacto, faltan plazos de conservación y supresión y no se tratan transferencias internacionales, encargados del tratamiento ni derechos de los titulares. Además, F4 exige la evaluación solo «si hay perfilado» y C8 «si hubo perfilado o datos personales». Exigiría unificar el disparador, realizar la evaluación antes de adoptar y desarrollar esas obligaciones."
+  },
+  "S3": {
+   "puntuacion": 3,
+   "justificacion": "Cubre lo esencial: la IA no es autora, responsabilidad humana, herramienta, propósito, verificación e imágenes. Pero no aporta un cotejo cláusula a cláusula con COPE y Elsevier, ubica toda la declaración en metodología cuando la editorial distingue el uso en la preparación del manuscrito (declaración separada) del uso en la investigación (métodos), y C13 aplica CRediT, taxonomía de contribuciones humanas, a la asistencia de IA. Exigiría una tabla de correspondencia, una versión editorial breve derivada de los trece campos y rotular C13 como metadato interno, no como atribución."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente solo dice que los modelos del CACES no mencionan la IA; no identifica ningún criterio, estándar o indicador al que sirva la evidencia generada. Exigiría una matriz evidencia-indicador-fuente de información-responsable y un reporte agregado por carrera, porque expedientes individuales no son evidencia de evaluación institucional."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "Cinco de trece elementos son de aplicación directa y solo uno pide reforma, lo que hace viable una adopción por instructivo. Pero esa reforma sostiene el régimen sancionador, otros cinco elementos requieren desarrollo interno y el análisis cubre un solo reglamento. Exigiría una versión adoptable sin la reforma, con consecuencias académicas no disciplinarias y un orden de actos normativos."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "El tutor firma el acuerdo, levanta acta, muestrea el 20 % de referencias, aplica nueve verificaciones, una lista de dieciséis y una rúbrica de ocho criterios, y el expediente reconoce que la carga no se ha medido. Exigiría pilotaje con horas por tesis, fusión de V1-V9 con C1-C16, reparto con biblioteca o coordinación y reconocimiento en el distributivo."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "La contratabilidad desde Ecuador se verificó en una sola de nueve herramientas, sin costes ni licencias. Además, F6 prevé asistencia sobre el borrador, pero cuatro herramientas lo prohíben por K1 y la redacción (T5) no es evaluable; y F5 prevé análisis asistido sin herramienta admisible. Exigiría verificar acceso, coste y contrato de cada una e incorporar o excluir expresamente herramientas para F5 y F6."
+  },
+  "I4": {
+   "puntuacion": 2,
+   "justificacion": "El comité de ética en IA no está constituido y el reglamento del comité de investigación en seres humanos no menciona la IA; el expediente reconoce que ninguna competencia está vigente. La estructura existente podría asumirlo, pero no se demuestra. Exigiría un acto que amplíe la competencia de ese comité, con procedimiento, perfil técnico y plazos, y un cauce para los casos sin sujetos humanos."
+  }
+ },
+ "abiertas": {
+  "A1": "No considero ajeno a la universidad pública el modelo en conjunto, sino la calibración de su categoría inaceptable. Equipara conductas de distinta naturaleza (fabricar datos, delegar una formulación, introducir datos personales) bajo un único régimen de fraude, y anuncia cinco usos cuando la tabla recoge siete. En un contexto sin tipificación previa ni formación generalizada, eso puede sancionar faltas subsanables y desincentivar la declaración honesta. Propongo una lista cerrada, definiciones comprobables y consecuencias graduadas.",
+  "A2": "(1) F5 prevé que la IA «ejecuta o asiste el análisis», pero T3 no tiene herramienta admisible y V-4 bloquea el flujo; esa compuerta no aparece en el nivel formativo. (2) F6 admite reformulación y traducción del borrador, P-A lo cita como insumo característico y a la vez prohíbe introducirlo en cuatro herramientas; las otras dos no están autorizadas para redacción. (3) F7 es over-the-loop pero contiene una autorización bloqueante. (4) El disparador de la evaluación de impacto difiere entre F4 y C8. (5) «Cinco usos» inaceptables frente a siete. (6) La tabla normativa describe un comité de bioética limitado a salud y la nota de F4 un comité con competencia sobre toda investigación con personas, sin explicar su relación. (7) C2 incluye en la lista de tareas declarables usos que no admiten declaración. (8) Los códigos C1-C16 designan a la vez campos y verificaciones. El vacío principal es que la validación recae casi siempre en quien ejecuta.",
+  "A3": "Protección de datos: Art. 42 de la LOPDP, sin evaluación de impacto realizada, y principio de conservación, sin plazos incorporados; contrastaría también las reglas de la misma ley sobre encargados, transferencias internacionales y derechos de los titulares. Política editorial: contrastaría la guía con la posición de COPE sobre autoría y herramientas de IA y con la política de Elsevier sobre IA generativa para autores, en particular la ubicación de la declaración, la exención de la corrección ortográfica y gramatical básica y las imágenes. Régimen disciplinario: Art. 38 del RRA, cuya extensión a la IA es interpretativa. CACES: falta la correspondencia con indicadores concretos del modelo de evaluación vigente.",
+  "A4": "La condición más limitante es la falta de un órgano competente en supervisión ética de IA, unida a la ausencia de evaluación de impacto y de contratos institucionales de herramientas. Haría falta una resolución del órgano colegiado superior que amplíe la competencia del comité de ética existente y apruebe el instructivo, la evaluación de impacto previa y la contratación con garantías de no entrenamiento. La carga del tutor exige además horas reconocidas en el distributivo, tras un pilotaje que la mida.",
+  "A5": "Fortaleza: una trazabilidad graduada por riesgo, con vocabulario cerrado de defectos y compuertas que detienen el proceso, acompañada de una declaración franca de límites. Limitación: acredita que existe un registro, no que hubo verificación humana, y no se ha pilotado; hoy es un diseño documentado, no un modelo de eficacia demostrada.",
+  "A6": "Eliminaría el campo C13 (marca de asistencia de IA por rol CRediT) de la declaración estudiantil. CRediT describe contribuciones de personas; en un trabajo normalmente individual aporta poco, duplica la información de C2 y C3, añade una regla de consistencia que el tutor debe comprobar y puede leerse como atribución de contribución a la IA. Marcar siempre Supervision y Validation como no asistidos tampoco acredita nada. Puede conservarse como opción interna en el nivel científico."
+ }
+}

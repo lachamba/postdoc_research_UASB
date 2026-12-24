@@ -1,0 +1,77 @@
+{
+ "juez": "E2-S",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El vacío está documentado (contraste de 13 dimensiones por 13 instrumentos; la IA no aparece en RRA, LOES, CACES ni reglamento institucional) y el problema es reconocible en la titulación. Falta un diagnóstico de usos reales en alguna universidad ecuatoriana, ajuste que puede declararse en la redacción."
+  },
+  "P2": {
+   "puntuacion": 2,
+   "justificacion": "Los cuatro niveles son razonables, pero el cuadro de la Capa 1 asigna corrección ortográfica y búsqueda de literatura a «Inaceptable» y fabricar datos o encargar el trabajo completo a «Limitado», en contradicción con F1, F2, F5, la Capa 0 y AO-05. Modificación: rehacer la asignación uso por uso, con criterio explícito de clasificación, verificar su coherencia con fases, matriz 6.2 y GAIDeT, y probar la concordancia entre tutores con casos."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La demarcación es útil y clara en AO-09: el nivel formativo acredita aprendizaje supervisado y el científico, reproducibilidad. Conviene redactar en un solo lugar la justificación y cómo se articula con los perfiles definidos por insumo y no por rol."
+  },
+  "P4": {
+   "puntuacion": 2,
+   "justificacion": "Tal como está el cuadro se prohíben cinco apoyos triviales o necesarios, como la búsqueda de literatura, y quedan como «permitidos con declaración agregada» la fabricación de datos y la delegación de la pregunta, las conclusiones o el trabajo completo. Modificación: intercambiar y depurar ambas listas e incorporar a los inaceptables la alteración de imágenes primarias y la introducción de datos personales sin base legal."
+  },
+  "C1": {
+   "puntuacion": 2,
+   "justificacion": "F3 se titula análisis de datos pero describe el diseño; F4 se titula diseño y recolección pero solo trata organización, codificación y datos personales; F5 y F6 repiten «redacción», y F6 incluye una «nueva delimitación del problema» sin contenido. Modificación: renombrar y reordenar (diseño, recolección, análisis, redacción, edición), con entrada, salida y regla de retorno por fase, y una fase explícita para los instrumentos y el trabajo de campo."
+  },
+  "C2": {
+   "puntuacion": 2,
+   "justificacion": "F0, acuerdo previo, figura como over-the-loop «posterior a la entrega»; F1 y F5 dicen «sin supervisión» aunque el tutor aprueba allí lo indelegable; F7 es before-the-loop en la tabla y over-the-loop en el texto; los flujos W no asignan modo por paso pese a AO-10. Modificación: definir operativamente cada modo y reasignarlo en las ocho fases y los 29 pasos."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "Los once puntos del nivel científico están bien situados, pero en el formativo la comprobación muestral del tutor (C5) no es bloqueante, no hay control del instrumento ni de los datos antes del campo, y F1 y F5 aparecen sin supervisión. Modificación: fijar puntos formativos numerados, con criterio de paso y consecuencia como en 8.1, en pregunta, diseño e instrumentos, datos e interpretación, incluida una verificación oral breve."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts, los trece campos y el control de versiones son una base sólida, pero el registro agregado no permite reconstruir, F4 no conserva nada sobre la codificación asistida, los plazos de conservación son solo propuesta (AO-03) y no se acredita que se verificó. Modificación: exigir por fase un mínimo de evidencia con plazo, soporte y responsable, más datos originales, libro de códigos, scripts y una prueba de comprensión del estudiante."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El Art. 31 se invoca como anclaje, pero el expediente no transcribe su texto ni contrasta fases, evidencias o rúbrica con él ni con la organización de la unidad de integración curricular. Modificación: matriz artículo por elemento del protocolo (Arts. 31, 38 y 61), incluidas las modalidades de titulación y las horas disponibles."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "V5 permite introducir datos personales de terceros en cualquier herramienta con solo mencionarlo y C8 declara que nunca se exige evaluación de impacto, contra F4, V-4 y AO-04; además no existe ninguna evaluación de impacto realizada. Modificación: invertir V5 y C8, exigir base de legitimación, minimización o anonimización, reglas de transferencia y conservación, y realizar la evaluación antes de adoptar."
+  },
+  "S3": {
+   "puntuacion": 2,
+   "justificacion": "V7 hace a la IA coautora con responsabilidad compartida y V3 exime de verificar referencias, lo que contradice C9, C13, C15, F2 y el principio de autoría humana; el expediente no presenta ningún contraste con el texto de COPE o de Elsevier. Modificación: corregir V3 y V7 y añadir una matriz requisito por requisito con ambas políticas, citadas y fechadas."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "No hay ningún criterio, indicador ni evidencia del CACES vinculado con el protocolo; solo se constata que sus modelos no mencionan la IA. Modificación: mapear las evidencias e indicadores de la capa 5 con criterios concretos del modelo de evaluación vigente, indicando responsable y formato, o retirar esta pretensión."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "El análisis por elementos es útil (5 directos, 5 con instructivo, 1 reforma), pero quedan pendientes la tipificación disciplinaria, el peso de la rúbrica, la competencia ética y la determinación se hizo en una sola universidad. Modificación: presentar una hoja de ruta con actos, órganos aprobadores y plazos, y una versión mínima adoptable con instructivo mientras se reforma."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga no se ha medido y el tutor debe firmar el acuerdo, aprobar pregunta y diseño, muestrear referencias, aplicar nueve verificaciones y dieciséis cotejos y calificar ocho criterios por cada estudiante. Modificación: estimar horas por tutoría con un pilotaje, fusionar verificaciones redundantes, graduar la exigencia por riesgo, fijar un máximo de tutorados y prever la formación y calibración de tutores."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "La contratabilidad desde Ecuador se verificó en una sola de nueve herramientas, no se informan costos ni licencias y cuatro de las seis autorizadas tienen restricción de insumo, sin ninguna para datos ni borradores. Modificación: añadir por herramienta plan exigido, costo, vía de contratación y alternativa gratuita admisible, y prever cómo cumple el protocolo quien no tenga acceso."
+  },
+  "I4": {
+   "puntuacion": 3,
+   "justificacion": "Existe un comité de ética con competencia sobre investigación con personas o su información, pero su reglamento no menciona IA, el CEIA que F4 invoca no está constituido y no se analiza capacidad ni el uso de IA sin sujetos humanos. Modificación: proponer el acto que amplíe competencias del comité existente, con miembros competentes en IA y datos, plazos de respuesta y sustituir toda mención operativa al CEIA."
+  }
+ },
+ "abiertas": {
+  "A1": "No es pertinente, tal como está, la prohibición de búsqueda de literatura, corrección ortográfica y gramatical, formato de citas, traducción de resúmenes y consulta de definiciones: inhabilita el protocolo, penaliza como fraude apoyos habituales y afecta más a estudiantes con menor dominio de la escritura o del inglés. A la vez, dejar como «limitados» la fabricación de datos y el encargo del trabajo vacía la finalidad formativa. Cuestiono también trasladar al tutor un régimen de verificación cuya carga no se ha medido.",
+  "A2": "(1) Listas de Inaceptable y Limitado cruzadas, con «Mínimo» que repite usos inaceptables. (2) V3 contradice F2, C4 y V-1; V5 y C8 contradicen F4, V-4 y AO-04; V7 contradice C9, C13 y C15. (3) La lista de cotejo anuncia 11 verificaciones bloqueantes y la tabla marca 10. (4) F0 «posterior a la entrega», F1 y F5 «sin supervisión» y F7 con dos modos distintos. (5) Títulos y contenidos de F3 y F4 desajustados; F5 y F6 solapadas. (6) F4 y F5 permiten asistencia en codificación y análisis de datos, pero la Capa 0 y V-4 no admiten ninguna herramienta para ello. (7) F6 prevé corrección y traducción del borrador, pero P-A prohíbe introducirlo en cuatro herramientas y no se identifica ninguna admisible para redactar (T5 no evaluable). (8) C10 admite salida de IA «transformada» en interpretación y conclusiones, que F5 declara indelegables.",
+  "A3": "LOPDP, Art. 42 (evaluación de impacto e intervención humana), contrastado con V5, C8 y el ítem C07 de conformidad; también las reglas de base de legitimación y conservación de la misma ley. COPE y Elsevier en autoría y responsabilidad humana y en verificación del contenido, contrastados con V3 y V7. RRA del CES, Art. 31, cuyo texto no se contrasta, y Art. 38, que hoy se activaría por usos triviales sin tipificación disciplinaria institucional (C12). CACES: ningún criterio o indicador del modelo de evaluación se identifica.",
+  "A4": "Impiden la adopción la falta de tiempo y formación reconocidos para el tutor, la ausencia de herramientas contratadas y de competencia ética vigente sobre IA. Se requiere: resolución del órgano colegiado superior que apruebe el instructivo y reforme el régimen disciplinario para tipificar el uso no declarado; reforma del reglamento del comité de ética que le atribuya competencia en IA; asignación de horas de tutoría en el distributivo con plan de formación; y presupuesto y contrato de licencias con evaluación de impacto previa. Antes de ello, un pilotaje en una carrera.",
+  "A5": "Principal fortaleza: la trazabilidad proporcional al riesgo (clases de prompt, registro del defecto detectado y evidencia externa), junto con la franqueza sobre límites y la compuerta V-4, que convierten la verificación en una práctica formativa observable. Principal limitación: el instrumento operativo no es aplicable en su estado actual porque el cuadro de riesgo y varias verificaciones del tutor (V3, V5, V7) y del cotejo (C8) dicen lo contrario de los principios del propio modelo, sin pilotaje que lo hubiera detectado y sin resolver cómo se acredita la verificación humana.",
+  "A6": "Eliminaría la lista separada de nueve verificaciones del tutor (6.4) como componente autónomo: duplica la lista de cotejo, aumenta la carga y contiene tres enunciados (V3, V5, V7) contrarios al modelo. Las comprobaciones válidas las integraría en un único cotejo de sustentación, acompañado de una breve verificación oral de comprensión."
+ }
+}

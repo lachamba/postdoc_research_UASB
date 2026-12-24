@@ -1,0 +1,77 @@
+{
+ "juez": "E3-S",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El vacío normativo está documentado (la IA no aparece en el RRA, la LOES, los modelos CACES ni el reglamento de la IES-R, y la Iniciativa 21 pide protocolos a las IES). Ajuste de redacción: declarar que no hay diagnóstico empírico de usos en universidades ecuatorianas."
+  },
+  "P2": {
+   "puntuacion": 3,
+   "justificacion": "Las cuatro categorías son operables, pero la asignación es propuesta sin validar y hay fronteras ambiguas: «corrección de estilo con cambio de contenido» es Limitado, mientras la clase complementaria se define como la que no altera el contenido. Modificación: criterios de asignación explícitos, con ejemplos de trabajos de integración curricular por modalidad y área, y reglas para los casos fronterizos."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La demarcación entre aprendizaje supervisado y reproducibilidad, con perfiles definidos por el insumo, es comprensible y útil. Ajuste: llevar al cuerpo del modelo la justificación que hoy solo aparece enunciada en el ajuste AO-09."
+  },
+  "P4": {
+   "puntuacion": 3,
+   "justificacion": "El núcleo (fabricar datos, suplantar autoría, tratar datos sin base legal) es correcto, pero el texto habla de «cinco usos» y la tabla contiene siete, y todos se remiten al fraude del Art. 38 sin demostrar que estén tipificados. Modificación: enumerar los siete y separar lo que ya es fraude o infracción legal de lo que es prohibición pedagógica con consecuencia formativa."
+  },
+  "C1": {
+   "puntuacion": 3,
+   "justificacion": "La secuencia F0-F7 es reconocible, pero F1 exige contrastar con literatura que se revisa en F2, y no hay un hito de aprobación ética y de datos antes de la recolección (C8 se comprueba al final). Modificación: declarar la iteración F1-F2 y añadir una compuerta previa entre F3 y F4."
+  },
+  "C2": {
+   "puntuacion": 2,
+   "justificacion": "Los cinco flujos y sus once puntos de validación no tienen modo de supervisión asignado, pese a que AO-10 dice asignarlo a cada paso, y en F4 el modo over-the-loop recae en un CEIA que no está constituido. Modificación mayor: matriz paso-modo-responsable para los 29 pasos y las etapas de W3, con un órgano existente en F4."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "Los puntos en referencias, análisis y cribado están bien situados, pero en el nivel formativo la evaluación de impacto se verifica antes de la sustentación, cuando el tratamiento ya ocurrió, y el muestreo del tutor (20 %) no es bloqueante. Modificación: hacer bloqueante la validación de datos previa a F4 y el muestreo de referencias."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts, el registro de referencias y la comprobación analítica permiten reconstruir lo principal, pero el registro agregado de usos limitados no permite reconstruir la interacción y los plazos, soporte y custodia solo figuran como ajuste propuesto (AO-03). Modificación: incorporar al protocolo formativo la conservación (lugar, formato, plazo, responsable) que ya se exige en el nivel científico."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "Se invoca el Art. 31 como anclaje, pero el expediente no reproduce su texto ni contrasta con las reglas de titulación las once condiciones bloqueantes que se añaden para sustentar. Modificación: matriz de compatibilidad con el Art. 31 y las disposiciones de integración curricular y titulación, con el acto interno que habilita cada condición y la garantía de debido proceso."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "No hay evaluación de impacto realizada ni se tratan las transferencias internacionales, el contrato con el encargado, los derechos del titular, los datos sensibles o de menores ni los datos personales de la propia Red de Prompts; además la regla dice «sin base y sin evaluación de impacto» en la capa 1 y solo «sin base legal» en F4. Modificación mayor: módulo LOPDP completo, con regla única y evaluación de impacto como condición previa."
+  },
+  "S3": {
+   "puntuacion": 3,
+   "justificacion": "Cubre responsabilidad humana, no autoría de la IA e imágenes, pero no presenta contraste requisito por requisito con COPE ni Elsevier, y fija la declaración en metodología, cuando Elsevier pide para la redacción asistida una sección propia antes de las referencias. Modificación: tabla de correspondencia y doble ubicación según el tipo de uso y el destino del texto."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente solo constata que los modelos del CACES no mencionan la IA; no identifica ningún modelo, criterio, estándar o indicador al que tribute la evidencia. Modificación mayor: mapear actas, rúbrica, lista de cotejo y registros a estándares del modelo de evaluación externa vigente, con fuente de información, periodicidad, responsable e indicadores agregados."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "Se declara una sola reforma, pero además se requieren cinco desarrollos por instructivo, una decisión sobre la rúbrica, la atribución de competencia ética y bloqueos a la sustentación; la tipificación disciplinaria está además sujeta a legalidad y debido proceso (LOES Art. 207). Modificación: hoja de ruta normativa con órgano, acto y plazo, y una fase piloto no sancionatoria."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "El propio expediente declara que la carga no se ha medido, y el tutor suma acuerdo inicial, aprobaciones, muestreo de referencias, nueve verificaciones de la declaración y dieciséis de cotejo. Modificación mayor: medir tiempos en un piloto, unificar V1-V9 con la lista de cotejo, graduar por riesgo y reconocer las horas en la distribución docente."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "La contratabilidad desde Ecuador se verificó en una sola de nueve herramientas, no hay costos, cuatro de las seis autorizadas tienen restricción de insumo y ninguna sirve para material inédito. Modificación mayor: verificar plan, precio, contratación pública y garantías de datos por herramienta, y definir una ruta viable sin pago o con solución institucional."
+  },
+  "I4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente muestra que el comité de ética existente no menciona la IA, que el CEIA no está constituido y que ninguna atribución sobre IA está vigente, aunque F4 y V-4 dependen de ese órgano. Modificación mayor: reformar el reglamento del comité de ética o crear la instancia, con competencia, perfiles, plazos y delegado de protección de datos."
+  }
+ },
+ "abiertas": {
+  "A1": "No sobra el enfoque, pero es poco pertinente en su forma actual la maquinaria de declaración y registro (13 campos, lista de 43 tareas, CRediT, C10 de financiamiento) aplicada a todo trabajo de integración curricular: responde a lógica de publicación científica y no distingue modalidades de titulación ni áreas. También la prohibición en bloque de siete usos sin calibración validada (P2, P4).",
+  "A2": "(1) F4 prevé que la IA organice y codifique datos, y F5 que ejecute o asista el análisis, pero T3 no tiene ninguna herramienta admisible y el perfil P-C excluye todas para datos. (2) F6 permite corregir y traducir con IA y P-A lista «su propio borrador en F6» como insumo, pero prohíbe introducirlo en las cuatro herramientas con K1, y P-C declara que no hay herramienta para material inédito. (3) La capa 1 dice «cinco usos» inaceptables y enumera siete; la condición sobre datos personales difiere entre capa 1 y F4. (4) La LOPDP se presenta como la única disposición ecuatoriana con exigencias sobre IA y luego se atribuyen cuatro exigencias específicas a la Estrategia nacional. (5) Art. 280 describe un Comité de Bioética limitado a salud y la nota de F4 un comité con competencia no limitada a salud; debe aclararse si son dos órganos. (6) Los flujos carecen de modo de supervisión. (7) V-4 exige un órgano de supervisión ética sin competencia vigente.",
+  "A3": "Protección de datos: contrastar con LOPDP Art. 20 (decisiones basadas en valoraciones automatizadas), Art. 42 (evaluación de impacto) y las disposiciones sobre categorías especiales, transferencias internacionales y relación con el encargado, además de su Reglamento General. Disciplina: LOES Art. 207 y el debido proceso del Art. 76 de la Constitución antes de tratar la detección de un uso como fraude. Aseguramiento de la calidad: estándares del modelo vigente de evaluación externa del CACES, que el expediente no identifica. Titulación: disposiciones de integración curricular del RRA además del Art. 31. Editorial: política de Elsevier sobre ubicación de la declaración de IA.",
+  "A4": "Impiden la adopción la falta de órgano con competencia en ética de IA, la ausencia de evaluación de impacto, la no verificada contratación de herramientas y la carga docente sin medir. Actos necesarios: resolución del órgano colegiado superior que reforme el reglamento del comité de ética y el régimen estudiantil y apruebe el instructivo; evaluación de impacto firmada con intervención del delegado de protección de datos; contratación institucional con cláusulas de no entrenamiento; y asignación de horas de tutoría, precedidas de un piloto.",
+  "A5": "Fortaleza: hace explícitos sus límites y los convierte en reglas verificables (compuerta V-4, usos no delegables, perfiles según el material introducido), con trazabilidad entre prompt, verificación y decisión. Limitación: no está probado ni puede acreditar que la verificación humana ocurrió, y descansa en órganos, herramientas y capacidad docente que el propio expediente muestra no disponibles.",
+  "A6": "Eliminaría, en el nivel formativo, el campo C13 (marca por rol CRediT) y con él el registro de atribución CRediT como condición bloqueante (C15, en la parte de CRediT; se conserva que la IA no figure como autora). Duplica información de C2 y C3, añade una regla de consistencia que carga a estudiante y tutor y sirve a la atribución editorial más que a la formación."
+ }
+}

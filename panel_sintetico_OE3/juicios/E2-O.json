@@ -1,0 +1,77 @@
+{
+ "juez": "E2-O",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El problema (uso de IA ya instalado en titulación e investigación, sin regla, verificación ni evidencia definidas) es reconocible, y la ausencia normativa está documentada en trece instrumentos. Convendría matizar la redacción: la prevalencia del uso se afirma sin datos propios de la universidad ecuatoriana."
+  },
+  "P2": {
+   "puntuacion": 3,
+   "justificacion": "Los cuatro niveles son comprensibles y orientan el registro, pero la asignación de usos es 'propuesta, no verificada' y agrupa en riesgo alto tareas muy dispares. Exigiría un criterio explícito de asignación (daño posible, reversibilidad, peso en el resultado de aprendizaje), ejemplos por tipo de trabajo de integración curricular y una regla para casos dudosos; el test de sustancialidad de AO-14 se menciona pero no se expone."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La demarcación es correcta y útil: el nivel formativo acredita aprendizaje supervisado y el científico, reproducibilidad (AO-09), con validadores y plantillas distintos. Falta solo aclarar en la redacción qué régimen rige cuando un trabajo de titulación se convierte en artículo, y conciliar los niveles con unos perfiles que dicen no depender del rol."
+  },
+  "P4": {
+   "puntuacion": 3,
+   "justificacion": "El núcleo prohibido (fabricar datos, encargar el trabajo, delegar interpretación y conclusiones) es acertado. Hay que modificar tres puntos: el texto habla de 'cinco usos' y la tabla enumera siete; 'delegar la formulación final' y 'delegar la interpretación' carecen de umbral observable frente a los usos permitidos de F1 y F5; y la conjunción 'sin base de legitimación y sin evaluación de impacto' deja sin resolver el caso en que falta solo una. También debe graduarse la respuesta, para no equiparar negligencia y fraude."
+  },
+  "C1": {
+   "puntuacion": 3,
+   "justificacion": "La secuencia F0-F7 es lógica y reconocible para quien dirige trabajos de grado, pero se presenta lineal y no prevé retornos (reformular la pregunta tras F2, rediseñar tras F4) ni la actualización del acuerdo F0. Exigiría reglas de iteración y reapertura, deslindar codificación en F4 de análisis en F5, y separar en F7 declaración, autorización y defensa, porque de la defensa no se dice nada operativo."
+  },
+  "C2": {
+   "puntuacion": 3,
+   "justificacion": "La tríada está bien elegida, pero su asignación es irregular: F7 se rotula over-the-loop aunque el tutor valida y bloquea caso por caso; F4 asigna over-the-loop a un CEIA no constituido; y los flujos W1-W6 no muestran modo por paso, pese a que AO-10 lo exige. Pediría definiciones operativas de los tres modos, reasignar F7 y F4 y añadir una columna de modo a los 29 pasos."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "Los puntos V-1, V-3, V-5 y V-11 están donde el riesgo lo pide. Sin embargo, diez de los once los valida solo el propio investigador; la compuerta V-4 no se traslada a F5, que sigue permitiendo que la IA 'ejecute' el análisis; y el muestreo del tutor en F2 (C5) no es bloqueante. Exigiría replicar V-4 en F5, un segundo validador en los puntos críticos y hacer bloqueante el muestreo de referencias."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La evidencia permite reconstruir la interacción declarada, y la tipología DF-1 a DF-7 es valiosa, pero el propio expediente admite que no acredita que la verificación ocurriera. Además, V2 exige registro por interacción en todo uso de riesgo alto, mientras 6.2 permite registro agregado para el prompt complementario de riesgo alto. Exigiría corregir esa contradicción, añadir una comprobación oral breve por hitos y fijar en el nivel formativo plazo, soporte y responsable de conservación."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El anclaje en el Art. 31 es plausible y no se aprecia incompatibilidad, pero el expediente lo afirma sin transcribir la disposición ni mostrar qué fase cumple qué exigencia. También hace depender del Art. 38 la sanción de usos que su régimen no menciona expresamente. Exigiría una tabla artículo-fase con el texto normativo y separar lo que el Art. 38 tipifica de lo que requiere norma interna."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "La cobertura se apoya casi solo en el Art. 42 y no hay ninguna evaluación de impacto realizada (C07, no conforme). Faltan en fases y lista de cotejo el consentimiento informado (Art. 250 g de la IES-R), las categorías especiales, el encargado del tratamiento, las transferencias internacionales y los derechos del titular; la propia Red de Prompts puede contener datos personales. Además F4 exige evaluación 'si hay perfilado' y C8 'si hubo perfilado o datos personales'. Exigiría un módulo de datos completo, un disparador único y la evaluación previa a la adopción."
+  },
+  "S3": {
+   "puntuacion": 3,
+   "justificacion": "Los trece campos cubren herramienta, propósito, responsabilidad, no autoría, imágenes y código, e incluso exceden lo editorialmente habitual. Pero el expediente no incluye correspondencia con COPE ni con Elsevier, y fija la declaración en metodología sin prever la ubicación o el formato que pida la editorial. Exigiría una tabla de correspondencia campo-exigencia y una versión breve exportable para revista."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente solo dice que los modelos del CACES no mencionan la IA; no identifica un solo indicador, criterio o fuente de información al que sirvan las evidencias. La utilidad es posible, no demostrada. Exigiría una matriz evidencia-indicador del modelo vigente, con agregación por carrera, responsable y periodicidad, e indicadores para la capa 5, que los anuncia en su título y no los presenta."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "De trece elementos, cinco son de aplicación directa y cinco se resuelven con instructivo, lo que hace viable una adopción gradual. Pero tipificar el uso no declarado exige reforma, hay un vacío institucional y sigue abierta la decisión sobre la rúbrica. Exigiría una versión mínima adoptable por instructivo, con rúbrica solo informativa y sin efectos sancionadores nuevos hasta la reforma."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga no se ha medido, según el propio expediente, y lo descrito es alto: acuerdo, actas, muestreo del 20 %, nueve verificaciones de la declaración, dieciséis de cotejo y ocho criterios de rúbrica por estudiante. Con varios dirigidos simultáneos, lo previsible es el cumplimiento formal. Exigiría fusionar V1-V9 con C1-C16, automatizar lo formal, limitar al tutor a unas pocas comprobaciones sustantivas y pilotar midiendo horas por trabajo."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "La contratabilidad desde Ecuador se verificó en una sola de las nueve herramientas cribadas y no se aportan costes ni licencias. Cuatro de las seis autorizadas activan K1, no hay ninguna para análisis de datos y la redacción no es evaluable; los asistentes generativos de uso general, los más probables entre estudiantes, no aparecen en el registro. Exigiría verificar acceso y coste de cada una, incluir esos asistentes y una ruta gratuita o sin IA para no crear inequidad."
+  },
+  "I4": {
+   "puntuacion": 3,
+   "justificacion": "Existe un comité de ética en seres humanos con reglamento propio y competencia amplia, base razonable para cubrir el vacío, pero hoy no tiene atribución sobre IA y el CEIA no está constituido. Exigiría un acto que amplíe la competencia de ese comité con asesoría técnica, y retirar el CEIA de F4 mientras no exista. Debe conciliarse además la sección 2, que solo cita un Comité de Bioética limitado a salud, con la nota de F4."
+  }
+ },
+ "abiertas": {
+  "A1": "No considero no pertinente ninguna capa completa, sino el alcance de dos elementos. Primero, la lista de usos inaceptables sin umbral observable ('delegar la interpretación'), unida a la remisión automática al régimen de fraude: en grado, donde se aprende a investigar, parte de esos usos son errores formativos y piden corrección antes que sanción. Además, sancionar lo que se declara (V8, C16), cuando el uso no declarado aún no está tipificado, incentiva a ocultar. Segundo, la clasificación por riesgo no distingue modalidades del trabajo de integración curricular ni niveles de experiencia del estudiante.",
+  "A2": "1) F5 admite que la IA ejecute o asista el análisis (riesgo alto), pero la capa 0 no autoriza ninguna herramienta para esa tarea y V-4 detiene el flujo solo en el nivel científico. 2) F1, F3 y F6 prevén asistencia que el perfil P-A no autoriza: solo admite búsqueda y síntesis; F6 además trabaja sobre el borrador, vetado en cuatro herramientas, y su tarea (T5) no es evaluable. 3) F7 se dice over-the-loop y es una autorización bloqueante; F4 depende de un comité inexistente. 4) V2 contradice la matriz 6.2 en el prompt complementario de riesgo alto. 5) Se anuncian cinco usos inaceptables y constan siete. 6) El campo C8 pide constancia de que el uso no concede derechos de entrenamiento; debe aclararse cómo se cumplimenta con herramientas que activan K1, regla que el expediente no define. 7) W6 asiste la redacción mientras RS9 excluye la IA del reporte, sin explicar la relación. 8) La sección 2 llama al Art. 42 'única' disposición con exigencias específicas sobre IA y a continuación atribuye cuatro a la Estrategia nacional. 9) Los códigos C1-C13 y C1-C16, y V1-V9 y V-1 a V-11, se confunden. Vacío principal: no hay reglas de retorno entre fases ni comprobación directa de la comprensión del estudiante.",
+  "A3": "La protección de datos. Contrastaría el modelo con la LOPDP completa y no solo con su Art. 42: bases de legitimación y consentimiento, categorías especiales, encargado del tratamiento, seguridad, transferencias internacionales, derechos del titular y el derecho frente a decisiones automatizadas, cuya ubicación en el Art. 42 pediría revisar sobre el texto legal. Añadiría a la lista de cotejo el consentimiento del Art. 250 lit. g del reglamento de la IES-R y la aprobación del comité de ética cuando haya participantes; hoy no figura ninguno de los dos. En segundo lugar, el CACES: falta el contraste con indicadores concretos del modelo de evaluación vigente. En tercero, faltan las tablas de correspondencia con el Art. 31 del RRA y con las políticas de COPE y Elsevier.",
+  "A4": "La condición más limitante es el tiempo del tutor: sin horas reconocidas, el protocolo se cumplirá en el papel. Haría falta un acto del órgano académico que reconozca esa carga en la distribución de actividades docentes, precedido de un piloto que la mida, y un plan de formación de tutores, que el expediente no contempla. Además: instructivo que apruebe una versión mínima; resolución que atribuya al comité de ética existente la competencia sobre IA; evaluación de impacto previa; verificación de contratación y presupuesto de herramientas; y, en un segundo momento, reforma del Art. 14 para tipificar el uso no declarado.",
+  "A5": "Fortaleza: convierte principios generales en decisiones situadas por fase, con reparto explícito entre IA, estudiante y tutor y evidencia asociada, y declara con honestidad sus límites, incluida la ausencia de herramienta admisible para datos. El prompt secundario con defecto tipificado tiene además verdadero valor formativo. Limitación: no se ha aplicado nunca y descansa en documentación que no acredita que el estudiante verificó o comprendió; al sumarse una carga tutorial no medida, el riesgo es una burocracia de cumplimiento que desplace el acompañamiento.",
+  "A6": "Eliminaría la lista de nueve verificaciones del tutor (V1-V9) como instrumento separado. Se solapa con la lista de cotejo (V3 con C4, V7 con C15, V8 con C16, V9 con C13 y C14), consume tiempo tutorial y comprueba sobre todo la forma. Integraría en la lista de cotejo lo no duplicado y dedicaría el tiempo liberado a una conversación breve por hito en la que el estudiante explique y defienda una muestra de sus decisiones y fuentes."
+ }
+}

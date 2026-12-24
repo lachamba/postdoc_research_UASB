@@ -1,0 +1,17 @@
+Ítem,Dimensión,Jueces,Jueces que lo consideran pertinente,I-CVI,Acuerdo esperado por azar,Kappa modificado,Interpretación del kappa,"Alcanza el umbral de 0,80",Media,Mediana,Desviación típica,Mínimo,Máximo
+P1,Pertinencia,15,15,1.0,3e-05,1.0,excelente,Sí,4.0,4.0,0.0,4,4
+P2,Pertinencia,15,0,0.0,3e-05,-0.0,insuficiente,No,3.0,3.0,0.0,3,3
+P3,Pertinencia,15,14,0.9333,0.00046,0.9333,excelente,Sí,3.933,4.0,0.258,3,4
+P4,Pertinencia,15,1,0.0667,0.00046,0.0662,insuficiente,No,3.067,3.0,0.258,3,4
+C1,Coherencia interna,15,7,0.4667,0.19638,0.3363,insuficiente,No,3.467,3.0,0.516,3,4
+C2,Coherencia interna,15,0,0.0,3e-05,-0.0,insuficiente,No,2.667,3.0,0.488,2,3
+C3,Coherencia interna,15,1,0.0667,0.00046,0.0662,insuficiente,No,3.067,3.0,0.258,3,4
+C4,Coherencia interna,15,0,0.0,3e-05,-0.0,insuficiente,No,2.733,3.0,0.458,2,3
+S1,Suficiencia regulatoria,15,6,0.4,0.15274,0.2918,insuficiente,No,3.4,3.0,0.507,3,4
+S2,Suficiencia regulatoria,15,0,0.0,3e-05,-0.0,insuficiente,No,2.067,2.0,0.258,2,3
+S3,Suficiencia regulatoria,15,0,0.0,3e-05,-0.0,insuficiente,No,2.667,3.0,0.488,2,3
+S4,Suficiencia regulatoria,15,0,0.0,3e-05,-0.0,insuficiente,No,2.0,2.0,0.0,2,2
+I1,Implementabilidad institucional,15,0,0.0,3e-05,-0.0,insuficiente,No,2.933,3.0,0.258,2,3
+I2,Implementabilidad institucional,15,0,0.0,3e-05,-0.0,insuficiente,No,2.0,2.0,0.0,2,2
+I3,Implementabilidad institucional,15,0,0.0,3e-05,-0.0,insuficiente,No,2.0,2.0,0.0,2,2
+I4,Implementabilidad institucional,15,0,0.0,3e-05,-0.0,insuficiente,No,2.333,2.0,0.488,2,3

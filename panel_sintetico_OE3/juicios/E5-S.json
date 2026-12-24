@@ -1,0 +1,77 @@
+{
+ "juez": "E5-S",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El problema (IA generativa ya en uso en integración curricular e investigación, sin reglas sobre admisibilidad, verificación y evidencia) es pertinente y el contraste normativo documenta el vacío. Ajuste: el expediente no aporta diagnóstico de uso en la universidad ecuatoriana y conviene declararlo así en el planteamiento."
+  },
+  "P2": {
+   "puntuacion": 3,
+   "justificacion": "Las cuatro categorías son manejables, pero no se enuncian criterios de asignación (probabilidad, gravedad, titulares afectados) y el riesgo para datos personales solo aparece como caso 'inaceptable', sin gradación para datos sensibles, seudonimizados o anonimizados. Modificación: añadir criterios explícitos de asignación y una fila propia para cada tipo de dato."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La demarcación entre aprendizaje supervisado y reproducibilidad es útil y el criterio por insumo la complementa bien. Ajuste: trasladar la formulación de AO-09 al cuerpo del modelo y aclarar qué régimen rige al estudiante que publica."
+  },
+  "P4": {
+   "puntuacion": 3,
+   "justificacion": "El núcleo es correcto, pero el uso con datos personales se prohíbe 'sin base de legitimación y sin evaluación de impacto', lo que deja en duda el caso en que falta solo una; 'encargar a un tercero humano' no es un uso de IA; y no se prohíbe usar detectores de IA o decisiones automatizadas como única base para calificar o sancionar al estudiante. Modificación: redactar 'sin base de legitimación, o sin evaluación de impacto cuando sea exigible', incluir datos sensibles y material inédito ajeno, y añadir esa prohibición."
+  },
+  "C1": {
+   "puntuacion": 3,
+   "justificacion": "La secuencia es razonable, pero la pregunta (F1) se aprueba antes de la revisión de literatura (F2) sin prever retorno, y no hay un paso de aprobación ética y consentimiento antes de recolectar datos (F4). Modificación: declarar la iteración F1-F2 e insertar una compuerta ética y de protección de datos previa a F4."
+  },
+  "C2": {
+   "puntuacion": 3,
+   "justificacion": "F1 a F6 reciben casi el mismo modo; el over-the-loop de F4 recae en un comité (CEIA) que no está constituido, F7 se llama over-the-loop aunque el tutor autoriza antes de la sustentación, y los flujos AI4Research no muestran modo por paso pese a AO-10. Modificación: definir operativamente cada modo, reasignar F4 y F7 y tabular el modo de cada paso de los flujos."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "V-4 y las verificaciones de referencias están bien situadas, pero en el nivel formativo no hay control previo al ingreso de datos o borradores en la herramienta: el control de F4 es una comprobación del propio estudiante, y F5 admite análisis asistido que el nivel científico bloquea. Modificación: trasladar a F4-F5 una compuerta equivalente a V-4, con validación antes de cualquier carga."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts con clases, defectos y matriz de granularidad permite reconstruir buena parte del proceso, pero no fija plazo, soporte, responsable ni integridad del registro en el nivel formativo (AO-03 sigue como propuesta), y en riesgo limitado el agregado no permite reconstruir interacciones. Modificación: incorporar plazos de conservación y supresión, custodio, fecha e integridad verificable y muestra mínima conservada en riesgo limitado."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El Art. 31 se invoca como anclaje y no se advierte incompatibilidad, pero el expediente no reproduce su texto ni demuestra la correspondencia, y añade once condiciones bloqueantes para la sustentación cuyo fundamento reglamentario no se muestra. Modificación: matriz Art. 31 frente a fases y norma habilitante de cada condición bloqueante."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "El tratamiento se reduce a base de legitimación y al Art. 42: no hay evaluación de impacto realizada, ni reglas de información a titulares, datos sensibles, anonimización, transferencias internacionales, contrato con encargado, plazos, derechos, delegado de protección de datos ni régimen para los datos personales que contiene la propia Red de Prompts; además, el disparador de la evaluación es contradictorio (F4: perfilado; C8: perfilado o datos personales). Modificación mayor: un capítulo de protección de datos con registro de actividades, roles, bases de legitimación, disparador único de la EIPD y EIPD efectuada antes de adoptar."
+  },
+  "S3": {
+   "puntuacion": 3,
+   "justificacion": "La declaración de trece campos es detallada y excluye la autoría de la IA, pero el expediente no contrasta requisito por requisito con el texto de COPE ni de Elsevier; hasta donde conozco, Elsevier pide declarar el apoyo a la redacción en una sección propia antes de las referencias y restringe las imágenes generadas, frente a V9 y C11 (verificar contra la política vigente). Modificación: añadir la matriz de correspondencia con fecha de consulta y ajustar ubicación e imágenes."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente solo constata que los modelos del CACES no mencionan la IA; no identifica criterio, indicador ni fuente de información a la que aporte la evidencia del protocolo. Modificación mayor: mapear los productos (acuerdos, listas de cotejo, registros agregados) a indicadores concretos del modelo de evaluación vigente, sin exponer datos personales, o retirar la pretensión."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "Según el propio análisis, cinco elementos exigen instructivo, uno está pendiente, uno es vacío y la tipificación del uso no declarado requiere reforma; sin ella el régimen de fraude no es plenamente aplicable y queda abierta la legalidad de la sanción. Modificación: fijar una adopción por etapas sin efectos disciplinarios ni calificación hasta aprobar el instructivo y la reforma."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga no se ha medido y el diseño suma acuerdo, actas, muestreo de al menos 20 % de referencias, verificaciones V1-V9 y dieciséis controles por estudiante. Modificación mayor: pilotar con medición de tiempo por tutoría, fusionar listas redundantes y fijar el reconocimiento horario."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "Se autorizan seis herramientas, pero la contratabilidad desde Ecuador se verificó en una sola de nueve cribadas, no se informan costos ni plan evaluado y no hay herramienta admisible para datos ni material inédito. Modificación mayor: verificar para cada una plan, costo, contrato de encargo, ubicación del tratamiento y condiciones de entrenamiento, y definir qué plan queda autorizado."
+  },
+  "I4": {
+   "puntuacion": 2,
+   "justificacion": "El comité de ética en IA no está constituido, el comité de investigación en seres humanos no menciona la IA y ninguna atribución de competencia sobre IA está vigente; además no se considera al delegado de protección de datos. Modificación mayor: resolución del órgano colegiado superior que atribuya competencia, integre perfiles de IA y protección de datos y fije quién actúa en F4 y V-4."
+  }
+ },
+ "abiertas": {
+  "A1": "No descarto ningún componente central por no pertinente. Las reservas son de calibración: la taxonomía de riesgo carece de criterios de asignación y de gradación por tipo de dato (P2), y la lista de prohibiciones incluye una conducta ajena a la IA (tercero humano) y omite la protección del estudiante frente a detectores de IA y decisiones automatizadas (P4).",
+  "A2": "1) F6 y el perfil P-A presentan el borrador propio como insumo característico, pero P-A prohíbe introducirlo en las cuatro herramientas con K1, P-B prohíbe el manuscrito inédito en cualquiera y P-C no admite ninguna; además T5 no es evaluable: la corrección, reformulación y traducción permitidas en F6 no tienen herramienta autorizada clara. 2) F4 y F5 prevén que la IA codifique y ejecute análisis, mientras T3 no tiene herramienta admisible y V-4 impide ejecutar W4. 3) La evaluación de impacto se activa por perfilado (F4), por perfilado o datos personales (C8) o como condición de la prohibición (capa 1). 4) El expediente dice que el Art. 42 es la única disposición ecuatoriana con exigencias específicas sobre IA y enseguida cuenta cuatro de la Estrategia nacional. 5) C8 exige constancia de que no se conceden derechos de entrenamiento, pero se autorizan herramientas con restricción por K1, regla que, como K2-K5, no se define. 6) Se habla de 'Capa 0' cuando la arquitectura declara las capas 1 a 5. 7) Los códigos C1-C13 designan a la vez campos de la declaración y verificaciones de la lista de cotejo, y V1-V9 se confunde con V-1 a V-11.",
+  "A3": "La protección de datos. Contrastaría con la LOPDP (artículos citados de memoria, a verificar en el texto oficial): principios, incluidos finalidad, minimización y conservación (Art. 10); legitimación y consentimiento (Arts. 7 y 8); deber de información (Art. 12); derecho a no ser objeto de decisiones basadas en valoraciones automatizadas (Art. 20), que es donde se ubicaría la intervención humana que el expediente atribuye al Art. 42; datos sensibles (Arts. 25 y 26); relación con el encargado (Art. 34); seguridad, protección desde el diseño y análisis de riesgo (Arts. 37 a 40); evaluación de impacto (Art. 42); delegado de protección de datos, obligatorio en el sector público (Art. 48); y transferencias internacionales (Arts. 55 y siguientes). El consentimiento amplio del Art. 250 lit. g del reglamento de la IES-R no basta por sí solo para cubrir el envío de datos de sujetos a un proveedor externo. Para S3 y S4 faltan las matrices de correspondencia con COPE, Elsevier y CACES.",
+  "A4": "Impiden la adopción: la ausencia de evaluación de impacto (que el propio expediente califica de crítica), la falta de órgano con competencia sobre IA, la tipificación disciplinaria pendiente y la falta de condiciones contractuales con los proveedores. Actos necesarios: resolución del órgano colegiado superior que apruebe el instructivo y atribuya competencia; EIPD dictaminada por el delegado de protección de datos; reforma del régimen disciplinario, verificando antes si la tipificación cabe en reglamento interno; y contratos o acuerdos de tratamiento para las herramientas autorizadas.",
+  "A5": "Fortaleza: declara sus límites y convierte la evaluación en restricciones operativas, en especial el criterio por material introducido y la compuerta bloqueante V-4, respaldados por un registro que distingue la verificación que detectó defectos. Limitación: la protección de datos está enunciada pero no operada (sin EIPD, roles, plazos ni transferencias), y el registro no acredita que la verificación humana haya ocurrido; sin piloto, tampoco se conoce su carga.",
+  "A6": "Eliminaría la rúbrica docente de ocho criterios como componente separado (R1-R8), al menos en esta versión: no está decidido si califica, carece de base reglamentaria, se solapa con la lista de dieciséis verificaciones y con V1-V9 y añade carga al tutor. Sus criterios formativos útiles pueden integrarse en la lista de cotejo como retroalimentación sin nota."
+ }
+}

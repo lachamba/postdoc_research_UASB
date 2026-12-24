@@ -1,0 +1,77 @@
+{
+ "juez": "E1-H",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El expediente documenta un vacío real: la IA interviene en los trabajos de integración sin marco institucional, y la LOES, el RRA del CES y el reglamento de la IES-R no mencionan la IA. La prevalencia de uso no se cuantifica, pero eso no afecta a la pertinencia del problema."
+  },
+  "P2": {
+   "puntuacion": 3,
+   "justificacion": "La estructura de cuatro niveles es adecuada, pero la asignación tiene incoherencias: «corrección de estilo con cambio de contenido» figura como riesgo limitado cuando la fase F6 exige verificar que no se introduzcan afirmaciones nuevas, y «código que produce resultados reportados» figura como riesgo alto mientras la compuerta V-4 bloquea el análisis de datos asistido. Exijo reclasificar esos usos y reconciliar la tabla de la capa 1 con F5, F6 y V-4."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La distinción entre nivel formativo y científico está justificada: el primero acredita aprendizaje supervisado y el segundo reproducibilidad, y así se traduce en dos plantillas de registro. Basta con explicitar esa demarcación, como propone AO-09."
+  },
+  "P4": {
+   "puntuacion": 3,
+   "justificacion": "Los usos inaceptables están bien elegidos (delegar la formulación, generar datos presentados como empíricos, encargar el trabajo, delegar la interpretación), pero la lista mezcla un requisito de licitud con un uso intrínsecamente prohibido: introducir datos personales sin base legal es una condición de tratamiento de la LOPDP, no un uso que deba prohibirse en todo caso. Además el texto anuncia «cinco usos» y enumera siete. Exijo mover ese punto a una condición de los usos de riesgo alto y corregir el recuento."
+  },
+  "C1": {
+   "puntuacion": 4,
+   "justificacion": "Las ocho fases siguen una secuencia lógica (acuerdo, problema, literatura, diseño, datos, análisis, redacción, declaración) y cada una tiene un objeto y un verificador distintos. Solo cabe un ajuste de redacción para delimitar la frontera entre F2 (síntesis) y F5 (análisis)."
+  },
+  "C2": {
+   "puntuacion": 3,
+   "justificacion": "Los modos de supervisión se asignan por fase, pero no por paso de los flujos W1-W6 ni por punto V-1 a V-11, y el propio AO-10 reconoce que la asignación es genérica. F4 combina dos modos en una misma fase y asigna over-the-loop a un comité de ética en IA que, según la nota de F4, no está constituido. Exijo asignar un modo a cada paso y sustituir el over-the-loop de F4 por un órgano existente o por una condición de activación."
+  },
+  "C3": {
+   "puntuacion": 4,
+   "justificacion": "Los once puntos de validación se sitúan en los pasos de mayor riesgo: verificación de existencia de referencias, correspondencia de síntesis con fuente, reproducibilidad del análisis, integridad tras la edición y doble revisión del cribado. El muestreo parcial de V-10 es razonable para un cribado; no exige cambios sustantivos."
+  },
+  "C4": {
+   "puntuacion": 2,
+   "justificacion": "El propio expediente reconoce que la evidencia no permite reconstruir la verificación humana: el registro acredita que existe y es coherente, pero no que la persona leyó lo que dice haber leído (sección 6.4 y límite 6). Además, los usos de riesgo limitado y mínimo se registran de forma agregada, lo que reduce la reconstruibilidad. Exijo un mecanismo de evidencia de la verificación (por ejemplo, comprobación por método independiente con registro del resultado) antes de considerar satisfecho este ítem."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El protocolo no contradice el RRA del CES y el Art. 31 se presenta como anclaje de la investigación formativa, pero el texto del artículo no se cita ni se muestra qué exigencias concretas (acuerdo F0, Red de Prompts, declaración de 13 campos) encajan en él. Varios elementos dependen de desarrollo normativo interno (instructivo). Exijo citar el artículo y mostrar la correspondencia punto por punto."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "Las exigencias de datos son insuficientes frente a la LOPDP: la evaluación de impacto del Art. 42 no se ha realizado (C07), el protocolo no fija la base de legitimación del tratamiento ni los plazos de conservación y supresión (AO-03), y la responsabilidad recae en una declaración del estudiante. Esto exige una modificación mayor del componente de datos, no un ajuste de redacción."
+  },
+  "S3": {
+   "puntuacion": 2,
+   "justificacion": "El expediente no contrasta la guía de declaración con las políticas de COPE ni de Elsevier, así que el cumplimiento no está demostrado. Además, la propia guía ha tenido que ampliarse con campos de financiamiento, figuras y roles CRediT (AO-15, AO-17, AO-20), lo que indica que la versión actual no era completa. Exijo una tabla de correspondencia campo por campo con las políticas citadas."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente no demuestra que la evidencia del protocolo sea utilizable en CACES: el texto reconoce que la expresión «inteligencia artificial» no aparece en los modelos de evaluación del CACES. No hay correspondencia entre indicadores del protocolo y criterios del CACES. Exijo esa correspondencia, o declarar el protocolo fuera del alcance de la acreditación."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "La mayoría de los elementos se pueden adoptar por instructivo, pero el expediente identifica una reforma reglamentaria necesaria (tipificar el uso generativo no declarado, C12) y un acto normativo previo para atribuir competencia de supervisión (AO-01). La reforma es acotada, por lo que basta con secuenciar la adopción y separar lo que sí puede hacerse por instructivo."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga del tutor no se ha medido (límite 10), y el protocolo le asigna el acuerdo F0, la aprobación de la pregunta, el muestreo de al menos el 20 % de las verificaciones, la revisión de la Red de Prompts completa y once verificaciones bloqueantes. Con ese volumen, la asunción por cohorte es dudosa. Exijo una estimación de horas por trabajo y un diseño que reduzca la carga, por ejemplo con registro agregado para usos de riesgo limitado."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "Solo dos de las seis herramientas (Scite y ResearchRabbit) quedan sin restricción de insumo; las otras cuatro activan K1 y no pueden recibir material del estudiante en algunos casos, y la contratabilidad desde Ecuador se verificó solo en una de nueve herramientas. No hay contratación institucional, y AO-06 la reconoce como condición. Exijo acceso institucional verificado para las herramientas que se pretenden autorizar."
+  },
+  "I4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente afirma que ninguna de las dos atribuciones de competencia sobre IA es hoy vigente: el comité de ética de la IES-R no menciona la IA y el comité de ética en IA del Marco no está constituido. La premisa de que la estructura existente cubre el vacío solo se sostiene si un acto normativo le atribuye esa competencia. Exijo que la premisa se formule como condición pendiente y no como hecho."
+  }
+ },
+ "abiertas": {
+  "A1": "Considero no pertinente el punto en que la categoría inaceptable incluye «introducir datos personales de sujetos de investigación en herramientas sin base de legitimación y sin evaluación de impacto». Es una condición de licitud del tratamiento que la LOPDP regula, no un uso que deba prohibirse en todo caso, y su ubicación bajo prohibición puede llevar a tratar como fraude un error de procedimiento. Lo trasladaría a las condiciones de los usos de riesgo alto, junto con la corrección del recuento de «cinco usos» frente a los siete enumerados.",
+  "A2": "Detecto dos inconsistencias principales. La primera es que F4 asigna a la vez human-in-the-loop y human-over-the-loop a través del CEIA, un comité que la propia nota de F4 reconoce como no constituido, de modo que el modo over-the-loop no es ejecutable. La segunda es que la capa 1 clasifica el código que produce resultados reportados como riesgo alto, mientras la compuerta V-4 bloquea el análisis de datos asistido por no existir herramienta admisible. Además, la Red de Prompts no acredita la lectura humana, lo que deja incompleta la reconstrucción del proceso.",
+  "A3": "La exigencia insuficientemente cubierta es la de la LOPDP art. 42 y su principio de conservación. La evaluación de impacto no se ha realizado, y el protocolo no fija base de legitimación ni plazos diferenciados de conservación y supresión; contrastaría ambos puntos con el texto del art. 42 y con el principio de conservación de la ley. Tampoco se demuestra la conformidad de la guía de declaración con las políticas de COPE y Elsevier, ni la utilidad de la evidencia ante el CACES.",
+  "A4": "La condición institucional que impediría adoptar el protocolo es la ausencia de competencia vigente para la supervisión ética de la IA: el comité de ética de la IES-R no la tiene y el comité de ética en IA del Marco no está constituido. Para removerla haría falta un acto del órgano colegiado superior que atribuya expresamente al comité de ética de investigación la competencia sobre trabajos con uso de IA, y, para la tipificación del uso generativo no declarado, una reforma del reglamento de régimen académico de la IES-R.",
+  "A5": "Fortaleza principal: el modelo distingue cuatro niveles de riesgo con un régimen de registro cruzado con la clase del prompt, y hace explícita la compuerta bloqueante V-4 en lugar de ocultar que ninguna herramienta evaluada es admisible para el análisis de datos. Limitación principal: no resuelve cómo se acredita que la verificación humana ocurrió, un punto que el propio expediente considera el más expuesto. A ello se suman la ausencia de aplicación empírica y la circularidad del marco de partida.",
+  "A6": "Eliminaría la rúbrica docente de ocho criterios de la capa 5. Su peso en la nota no está decidido, el reglamento no le da cobertura normativa, y en buena parte duplica lo que ya recogen la Red de Prompts y la lista de cotejo previa a la sustentación. Como añade carga al tutor, que ya es un punto no medido, su coste supera a su aportación en el estado actual del modelo."
+ }
+}

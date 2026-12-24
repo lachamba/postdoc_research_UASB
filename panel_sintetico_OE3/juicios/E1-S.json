@@ -1,0 +1,77 @@
+{
+ "juez": "E1-S",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El vacío normativo está documentado en el contraste (169 determinaciones; la IA no figura en RRA del CES, LOES, CACES ni reglamento de la IES-R) y el problema es real. Ajuste de redacción: declarar que no hay diagnóstico empírico del uso de IA por estudiantes o docentes ecuatorianos y que la generalización a la universidad pública parte de un solo reglamento."
+  },
+  "P2": {
+   "puntuacion": 3,
+   "justificacion": "Las cuatro categorías sirven, pero la asignación no cubre usos habituales del estudiantado (redactar párrafos o secciones con IA, resumir o explicar un texto para estudiar, idear temas, retroalimentación sobre el borrador) y sitúa en «limitado» la corrección de estilo con cambio de contenido. Exijo incorporar esos usos con su categoría, definir cuándo la edición altera contenido y validar la asignación con casos resueltos por tutores, con medida de acuerdo entre clasificadores."
+  },
+  "P3": {
+   "puntuacion": 3,
+   "justificacion": "La distinción es útil (acreditar aprendizaje frente a reproducibilidad), pero solo se justifica en una línea (AO-09) y luego se desdibuja: los perfiles se definen por el insumo y no por el nivel, y la verificación afirmación por afirmación contra la fuente (V-3) se exige en el flujo científico y no aparece formulada igual en F2. Exijo un apartado con los criterios que diferencian ambos niveles en finalidad, evidencia, rigor y responsable."
+  },
+  "P4": {
+   "puntuacion": 3,
+   "justificacion": "Los usos prohibidos son razonables, pero la condición «sin base de legitimación y sin evaluación de impacto» (conjuntiva) contradice F4 y V5, donde basta la falta de base legal. Además, «delegar» no tiene criterio operativo de detección ni de prueba y activa el régimen de fraude. Exijo corregir la regla de datos, definir conductas observables para cada uso prohibido, incluir la generación de texto sustantivo presentado como propio y describir el debido proceso, sin admitir detectores automáticos como única prueba."
+  },
+  "C1": {
+   "puntuacion": 3,
+   "justificacion": "La secuencia es reconocible, pero F0 fija categorías de riesgo «aplicables al tema» antes de delimitar el problema (F1), no hay un hito de aprobación ética o de consentimiento antes de recolectar datos y no se prevé la iteración entre F1-F3 ni entre F5-F6. Exijo un F0 revisable, la aprobación ética como condición de entrada a F4 y las reglas de retorno entre fases."
+  },
+  "C2": {
+   "puntuacion": 2,
+   "justificacion": "El modo over-the-loop de F4 recae en un CEIA que no está constituido; F7 se rotula over-the-loop aunque el tutor valida antes de autorizar (control en curso o previo), y los flujos W1-W6 no asignan modo a sus pasos ni a sus once puntos de validación, pese a que AO-10 lo propone. Exijo definir operativamente los tres modos, asignarlos a todas las fases y puntos V con un responsable existente y corregir F4 y F7."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "Las compuertas V-4, V-5 y la aprobación de pregunta e interpretación están bien situadas, pero en el nivel formativo el muestreo del 20 % de referencias no es bloqueante y ningún punto comprueba que el estudiante comprende y puede defender lo verificado, justo el límite que el modelo declara abierto. Exijo una verificación oral breve con muestra de ítems de riesgo alto (en F2, F5 y en la defensa) y que el muestreo del tutor tenga consecuencia definida."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts, los actas y el control de versiones dan una buena base, pero en riesgo limitado y mínimo el registro agregado no permite reconstruir, no se fijan plazos, soporte ni responsable de conservación en el nivel formativo (AO-03 solo lo propone), las plantillas A y E no se muestran y el control de versiones no es bloqueante. Exijo especificar esos elementos, conservar las salidas de riesgo alto y hacer bloqueante el historial de versiones."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El Art. 31 se invoca como anclaje, pero el expediente no transcribe su contenido ni muestra la correspondencia entre sus exigencias y las fases, de modo que la compatibilidad queda afirmada más que demostrada. Exijo una matriz Art. 31 (y Art. 38) frente a fases, evidencias y evaluación, incluidas las modalidades de integración curricular a las que aplica."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "Solo se desarrolla el Art. 42; no hay evaluación de impacto realizada (C07, AO-04) ni tratamiento demostrado de bases de legitimación, información a titulares, minimización o anonimización, transferencia internacional, derechos, conservación y supresión, incluidos los datos que queden en la Red de Prompts anexa. Exijo ese desarrollo completo, la evaluación de impacto previa a la adopción y la corrección de la regla conjuntiva de la capa 1."
+  },
+  "S3": {
+   "puntuacion": 3,
+   "justificacion": "La guía cubre aspectos esperables (IA no autora, herramienta y versión, propósito, responsabilidad, imágenes), pero el expediente no reproduce ni contrasta ninguna disposición de COPE o de Elsevier, así que la satisfacción no está demostrada. Exijo una tabla exigencia por exigencia, con versión y fecha de cada política, que revise en particular la ubicación de la declaración que pide la revista (puede diferir de la sección de metodología) y el régimen de imágenes."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "No se identifica ningún modelo, criterio o indicador del CACES ni la evidencia que el protocolo le aportaría; la capa 5 anuncia «indicadores» que el expediente no presenta. Exijo una matriz criterio CACES, evidencia del protocolo e indicador calculable con su fuente y responsable, o retirar la afirmación."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "Según el propio análisis, solo 5 de 13 elementos son de aplicación directa; faltan un instructivo para otros 5, la tipificación disciplinaria del uso no declarado, la decisión sobre el peso de la rúbrica y atribuir competencia sobre IA, y todo se determinó sobre un solo reglamento. Exijo una ruta de adopción que separe lo aplicable ya como piloto de lo que requiere acto del órgano colegiado, con el texto propuesto de la reforma."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga no se ha medido y el tutor debe firmar el acuerdo, aprobar actas, muestrear referencias, revisar nueve verificaciones y dieciséis ítems de cotejo y evaluar ocho criterios por cada trabajo, sin estimación de horas ni de tutorados simultáneos. Exijo un pilotaje con medición de tiempos, consolidar los instrumentos redundantes (V1-V9, cotejo y rúbrica) y una versión mínima proporcional al riesgo."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "El acceso desde Ecuador se verificó en una sola de nueve herramientas cribadas, no se presentan costos ni licencias, y AO-06 condiciona la admisibilidad estudiantil a contratación institucional que no existe. Exijo verificar contratabilidad, costo por usuario, condiciones del plan gratuito e institucional de las seis y prever qué se hace si no se contratan."
+  },
+  "I4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente muestra que ninguna atribución de competencia sobre IA está vigente: el comité de ética en IA no existe, el de seres humanos no menciona la IA y el de Bioética está limitado a salud; aun así F4 y V-4 dependen de ese órgano. Exijo proponer el acto concreto que amplíe la competencia de un comité existente (o cree el CEIA), con integrantes con formación en IA y datos, plazos de respuesta y sustitución mientras tanto."
+  }
+ },
+ "abiertas": {
+  "A1": "No son pertinentes en su forma actual, para el nivel formativo, la carga documental de la capa 4 (trece campos, clases de prompt, tipología de defectos, GAIDeT de 43 tareas y roles CRediT por trabajo de titulación), pensada con lógica de publicación científica, ni la dependencia de herramientas de descubrimiento bibliográfico que no corresponden a lo que el estudiantado suele usar (asistentes generalistas, no evaluados). Una universidad pública con tutorías masificadas y sin licencias contratadas difícilmente sostendrá ambas cosas.",
+  "A2": "(1) P-A prohíbe introducir el borrador propio en las cuatro herramientas con K1 y las otras dos no ofrecen redacción (T5 no es evaluable), pero F6 prevé que la IA corrija, reformule y traduzca ese borrador: no hay herramienta de capa 0 para F6, y tampoco queda claro cuál sirve para F1, F3, F4 y F5. (2) F4 permite apoyo en codificación de datos y F5 que la IA ejecute el análisis, cuando T3 no tiene herramienta admisible. (3) La capa 1 exige falta de base y de evaluación de impacto a la vez; F4 y V5 solo falta de base. (4) Elicit y Perplexity figuran en P-C excluidas también por K2 no determinada, pero el registro de capa 0 solo consigna K1. (5) C8 exige constancia de no entrenamiento; si K1 refleja la falta de esa garantía, las herramientas «autorizadas con restricción» no permitirían cumplimentarlo (hay que aclarar el contenido de K1, que el expediente no define). (6) Los prompts secundarios se presentan como prueba de verificación efectiva, contra el límite 6; además pueden fabricarse y su ausencia no prueba falta de revisión. (7) Los identificadores C1-C13 (campos) y C1-C16 (cotejo), y C1-C4 de coherencia, se prestan a confusión. (8) Modos de supervisión: CEIA inexistente, F7 mal rotulado y flujos sin modo asignado.",
+  "A3": "LOPDP: además del Art. 42, los principios y obligaciones de base de legitimación, finalidad, minimización, conservación, información y derechos del titular, seguridad y transferencia internacional; no existe evaluación de impacto realizada. RRA del CES, Art. 31 y Art. 38: falta la correspondencia disposición por disposición y el debido proceso disciplinario. COPE (posición sobre autoría y herramientas de IA) y política de Elsevier sobre IA generativa en la escritura: deben contrastarse textualmente, incluida la ubicación de la declaración y el tratamiento de imágenes. CACES: identificar criterios e indicadores del modelo de evaluación vigente. Estrategia nacional de IA, Iniciativa 21: el propio AO-13 admite que el protocolo cubre un objeto distinto y contiguo; faltan explicabilidad y mitigación de sesgos.",
+  "A4": "Impiden la adopción: ausencia de órgano con competencia sobre IA, falta de tipificación del uso no declarado, evaluación de impacto no realizada, herramientas sin contratación ni acceso verificado y carga tutorial sin medir ni reconocida en la distribución de horas. Actos necesarios: resolución del órgano colegiado superior que apruebe un instructivo y un pilotaje acotado y asigne la competencia a un comité existente; reforma del reglamento disciplinario; evaluación de impacto aprobada; contratación o convenio de herramientas; reconocimiento de horas de tutoría y plan de formación de tutores en IA.",
+  "A5": "Fortaleza: trata la IA por tarea, insumo y riesgo, con trazabilidad y límites declarados con franqueza; la compuerta V-4 y las etapas de revisión sistemática sin IA son decisiones bien fundadas. Limitación: es un diseño documental sin aplicación empírica que no acredita aprendizaje ni verificación humana real; confía en registros autodeclarados, difíciles de comprobar y costosos, y no cubre con herramientas autorizadas buena parte de las fases que regula, lo que puede empujar al uso no declarado.",
+  "A6": "Eliminaría del nivel formativo el campo C13 (roles CRediT asistidos) y la marca CRediT asociada en F7 y en el cotejo C15: es una lógica de atribución editorial, duplica lo que ya registran C2 y C3, exige una regla de consistencia cruzada que carga a estudiante y tutor y no aporta evidencia de aprendizaje. Bastaría la declaración de que la IA no es autora; CRediT puede conservarse para el nivel científico."
+ }
+}

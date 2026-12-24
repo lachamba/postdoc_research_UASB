@@ -1,0 +1,77 @@
+{
+ "juez": "E5-S",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El problema (IA generativa ya presente en titulación e investigación sin marco que fije usos, verificación y evidencia) es pertinente y el contraste normativo documenta el vacío. Ajuste de redacción: el expediente no aporta diagnóstico empírico de la magnitud en la universidad pública y debe presentarlo como vacío normativo, no como prevalencia medida."
+  },
+  "P2": {
+   "puntuacion": 2,
+   "justificacion": "La estructura de cuatro niveles es razonable, pero la tabla de la capa 1 está mal poblada: 'Inaceptable' contiene ortografía, citas, traducción, búsqueda y definiciones; 'Limitado' contiene fabricación de datos y delegación total; y ortografía y citas figuran a la vez como inaceptables y mínimos. Modificación: reasignar íntegramente los usos, alinear la tabla con las fases F1, F2, F5 y F6 y con C11, e incluir como inaceptable introducir datos personales sin base de legitimación o material inédito en herramientas con K1."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La demarcación (aprendizaje supervisado frente a reproducibilidad) es útil y los perfiles por insumo evitan que el rol determine el régimen de datos. Ajuste de redacción: explicar en el cuerpo del modelo, y no solo en AO-09, por qué se distinguen los niveles y cómo convive esa distinción con perfiles definidos por el material."
+  },
+  "P4": {
+   "puntuacion": 2,
+   "justificacion": "Tal como está escrita, la categoría prohíbe usos inocuos y deja como 'permitidos con declaración agregada' la fabricación de datos y la elaboración completa del trabajo, lo que contradice 6.2, F1, F5 y la fila 'Mínimo'. Modificación: trasladar a 'Inaceptable' los cuatro usos hoy listados en 'Limitado', retirar los cinco actuales, y añadir alteración de imágenes primarias, tratamiento de datos personales sin base legal e ingreso de manuscritos inéditos ajenos o propios en herramientas no admisibles."
+  },
+  "C1": {
+   "puntuacion": 2,
+   "justificacion": "F3 se titula 'Análisis e interpretación de los datos' pero describe el diseño; F4 agrupa diseño, recolección y tratamiento después de F3; F5 y F6 comparten redacción, y F6 añade una 'nueva delimitación del problema' que no desarrolla. Modificación: reordenar como diseño (F3), recolección y protección de datos (F4), análisis e interpretación (F5) y redacción y edición (F6), con el control de datos personales antes de recolectar."
+  },
+  "C2": {
+   "puntuacion": 2,
+   "justificacion": "F0 se marca 'over-the-loop (posterior a la entrega)' siendo un acuerdo previo; F7 figura como 'before-the-loop' en la tabla y 'over-the-loop' en el texto; F1 y F5 aparecen 'Sin supervisión' aunque el tutor aprueba. Modificación: definir operativamente los tres modos, reasignarlos fase por fase y extenderlos de forma explícita a los pasos de W1 a W6."
+  },
+  "C3": {
+   "puntuacion": 2,
+   "justificacion": "Las fases con uso potencialmente inaceptable (F1, F5) se declaran sin supervisión, y V3, V5 y V7 anulan la verificación de referencias, la base de legitimación y la no autoría de la IA; en el nivel científico casi todo lo valida el propio investigador. Modificación: corregir V3, V5, V7 y C8 de la lista de cotejo, fijar modo de supervisión en F1 y F5 y exigir un segundo validador en V-10 a V-11 y ante datos personales."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts con clases, defectos tipificados y matriz clase por riesgo permite reconstruir buena parte del proceso, pero no fija plazo, soporte ni responsable de conservación en el nivel formativo (AO-03 queda propuesto) y no acredita que la verificación ocurrió. Modificación: incorporar la tabla de conservación y supresión, seudonimización de los registros y una evidencia mínima de verificación (pasaje y página de la fuente, comprobación en defensa sobre una muestra)."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El Art. 31 se invoca como anclaje de la investigación formativa, pero el expediente no reproduce su texto ni muestra cómo cada fase, la compuerta de sustentación y la rúbrica son compatibles con él y con las modalidades de titulación. Modificación: añadir una matriz de compatibilidad con el texto del artículo y justificar que las verificaciones bloqueantes no crean requisitos de titulación sin norma interna que los respalde."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "V5 permite introducir datos personales en cualquier herramienta sin base de legitimación ni evaluación de impacto y C8 excluye la evaluación del Art. 42 en todo caso, en contradicción con F4, V-4, C07 y AO-04; además no hay evaluación realizada ni se tratan transferencia internacional, encargado, delegado, derechos ni datos sensibles. Modificación: suprimir V5 y C8, y añadir un apartado LOPDP con bases de legitimación, información al titular, minimización y anonimización, régimen de datos sensibles, transferencias, contrato de encargado, delegado de protección de datos, evaluación de impacto con criterios de activación y plazos de conservación."
+  },
+  "S3": {
+   "puntuacion": 2,
+   "justificacion": "V7 convierte a la IA en coautora y corresponsable y V3 exime de verificar referencias, lo que choca frontalmente con el criterio de COPE y Elsevier (la IA no es autora y las personas responden y verifican), y contradice C9, C15 y F2; el expediente tampoco reproduce ni coteja las políticas de ambos. Modificación: corregir V3 y V7 y añadir una matriz requisito por requisito con versión y fecha de cada política, incluida la ubicación de la declaración que pide Elsevier, distinta de la sección de metodología para la asistencia de redacción."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "No se presenta ningún criterio, estándar o indicador de los modelos del CACES ni su correspondencia con las evidencias del protocolo, y la capa 5 anuncia indicadores que no aparecen. Modificación: elaborar la matriz evidencia, indicador CACES, fuente y responsable, con indicadores agregados y anonimizados."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "El análisis de 13 elementos muestra que cinco se aplican directamente y cinco requieren instructivo, pero queda una reforma reglamentaria (tipificar el uso generativo no declarado), una decisión pendiente y un vacío institucional. Modificación: separar lo adoptable como piloto por instructivo, sin efectos sancionatorios ni calificación, de lo que exige reforma previa, con cronograma de actos y órgano competente."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga del tutor no se ha medido (límite 10) y el protocolo le exige acuerdo, aprobación, muestreo, revisión de la declaración en nueve puntos y una lista de dieciséis verificaciones. Modificación: estimar horas por trabajo en un piloto, unificar V1-V9 con la lista de cotejo y fijar número máximo de tutorados y reconocimiento de la carga."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "La contratabilidad solo se verificó en una de las nueve herramientas cribadas, el registro no indica plan ni condiciones de acceso pese a AO-06, y Elicit y Perplexity aparecen autorizadas con K2 'no determinada' que la tabla 9.2 omite. Modificación: documentar por herramienta plan, costo, vía de contratación, contrato de tratamiento y estado de K1 y K2, y suspender la autorización mientras una regla eliminatoria no esté determinada."
+  },
+  "I4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente reconoce que ni el comité de ética en seres humanos ni el comité de ética en IA tienen hoy competencia vigente sobre IA, y aun así F4 y V-4 asignan funciones a un CEIA u órgano no constituido. Modificación: acto del máximo órgano colegiado que amplíe la competencia del comité existente (con perfil en IA y datos) o cree el órgano, articulado con el delegado de protección de datos, y regla transitoria mientras tanto."
+  }
+ },
+ "abiertas": {
+  "A1": "No es pertinente la lista actual de usos inaceptables (corrección ortográfica, formato de citas, traducción de resúmenes, búsqueda de literatura, consulta de definiciones): prohibir apoyos básicos y de accesibilidad lingüística penaliza al estudiantado con menos recursos, resulta inverificable y empuja al uso no declarado, mientras las conductas graves quedan en 'Limitado'. Tampoco lo es apoyar el régimen en herramientas cuya contratabilidad desde Ecuador no se ha verificado.",
+  "A2": "1) Capa 1 invertida entre 'Inaceptable' y 'Limitado' y duplicada con 'Mínimo'. 2) V3, V5 y V7 contradicen F2, F4, V-1, C4, C9, C15, R2 y R7. 3) C8 de la lista de cotejo (nunca exigir evaluación de impacto) contradice F4, V-4, C07 y AO-04. 4) Se anuncian 11 verificaciones bloqueantes y solo 10 están marcadas 'Sí'. 5) Modos de supervisión inconsistentes en F0, F7, F1 y F5. 6) F3 y F4 con títulos y contenidos cruzados. 7) La tabla 9.2 solo registra K1 para Elicit y Perplexity, mientras 9.3 añade K2 no determinada. 8) V8 y C16 cubren detección de uso inaceptable sin un procedimiento de detección ni garantías de defensa del estudiante.",
+  "A3": "La protección de datos personales. Contrastaría con la LOPDP, además del Art. 42 (evaluación de impacto): los principios (Art. 10), las bases de legitimación y el consentimiento (Arts. 7 y 8), el derecho a la información (Art. 12), el derecho a no ser objeto de decisiones basadas en valoraciones automatizadas (Art. 20), las categorías especiales (Arts. 25 y siguientes), la seguridad, protección desde el diseño y análisis de riesgo (Arts. 37 a 40), la comunicación y el encargo a terceros, la transferencia internacional y el delegado de protección de datos, obligatorio en el sector público, junto con el Reglamento General a la LOPDP. La numeración procede de mi conocimiento y debe verificarse en el texto oficial. En particular, el expediente atribuye al Art. 42 la intervención humana frente a decisiones automatizadas, materia que a mi entender regula el Art. 20; hay que verificarlo, porque de ello depende también la afirmación de que solo el Art. 42 impone exigencias sobre IA. También faltan la matriz frente a COPE y Elsevier y frente a los modelos del CACES.",
+  "A4": "Impiden la adopción: la evaluación de impacto no realizada (que AO-04 califica de condición previa), la falta de órgano con competencia sobre IA, la no tipificación del uso no declarado, la contratación de herramientas sin verificar y la carga tutorial sin medir. Actos necesarios: resolución del máximo órgano colegiado que atribuya la competencia y apruebe el instructivo; designación o intervención documentada del delegado de protección de datos y evaluación de impacto aprobada; reforma del régimen disciplinario; proceso de contratación con cláusulas de no entrenamiento y encargo de tratamiento; y distributivo que reconozca horas al tutor.",
+  "A5": "Fortaleza principal: declara sus límites y decide por el material que se introduce, con una compuerta bloqueante (V-4) que impide analizar datos cuando no hay herramienta admisible; es una aplicación concreta de protección desde el diseño, apoyada en una trazabilidad que registra los defectos detectados. Limitación principal: los instrumentos que se aplicarían (tabla de riesgo, V1-V9 y lista de cotejo) contienen reglas contrarias a sus propios principios y a la protección de datos, sin piloto que lo hubiera detectado y sin forma de acreditar que la verificación humana ocurrió.",
+  "A6": "Eliminaría la tabla V1-V9 como instrumento independiente: duplica la lista de cotejo C1-C16, concentra contradicciones graves (V3, V5, V7) y añade carga al tutor. Sus comprobaciones válidas (V1, V2, V4, V6, V8 y V9) deben integrarse en una sola lista por fase."
+ }
+}

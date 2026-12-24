@@ -1,0 +1,77 @@
+{
+ "juez": "E1-S",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El vacío normativo está bien documentado (13 dimensiones × 13 instrumentos, ausencia de «inteligencia artificial» en RRA, LOES, CACES e IES-R, Iniciativa 21), lo que acredita un problema real. El uso efectivo de IA generativa por estudiantes se afirma sin datos; convendría redactarlo como supuesto o citar la evidencia."
+  },
+  "P2": {
+   "puntuacion": 2,
+   "justificacion": "Cuatro niveles son razonables, pero la tabla de la capa 1 asigna a «Inaceptable» usos triviales (ortografía, búsqueda de literatura) y a «Limitado» el fraude (fabricar datos, encargar el trabajo), repite ortografía y formato en «Mínimo» y contradice F2 y F6. Modificación: reasignar los usos, dar criterios operativos de asignación y validarlos con casos de trabajos de integración curricular (incluidas la traducción y la búsqueda), con una sola tabla coherente en capa 1, fases, campo C2 y lista de cotejo."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La demarcación entre aprendizaje supervisado (formativo) y reproducibilidad (científico), con perfiles de uso según el insumo, es útil y comprensible. Basta redactar la justificación en el cuerpo del modelo, no solo como ajuste AO-09, y aclarar qué régimen sigue un estudiante cuyo trabajo es una revisión sistemática."
+  },
+  "P4": {
+   "puntuacion": 2,
+   "justificacion": "Tal como está escrita, la categoría prohíbe corrección ortográfica, formato de citas, traducción de resúmenes, búsqueda y definiciones, y deja como permitidos con declaración agregada la fabricación de datos y la delegación del trabajo completo. Modificación: intercambiar y depurar las filas, incorporar en la tabla la alteración de imágenes primarias, la introducción de datos personales sin base legal y de material inédito en herramientas con K1, y redactar la IA como autora entre lo prohibido."
+  },
+  "C1": {
+   "puntuacion": 2,
+   "justificacion": "Los rótulos de F3 y F4 están cruzados (F3 «análisis e interpretación» describe el diseño; F4 «diseño y recolección» describe el tratamiento de datos) y F6 «nueva delimitación del problema» se solapa con F1 y con la redacción de F5. Modificación: renombrar y reordenar F3–F6 (diseño, recolección y tratamiento, análisis e interpretación, redacción y edición) y declarar explícitamente las iteraciones."
+  },
+  "C2": {
+   "puntuacion": 2,
+   "justificacion": "F0 se rotula over-the-loop siendo un acuerdo previo; F1 y F5 figuran «Sin supervisión» aunque el tutor aprueba y son las fases con riesgo inaceptable; F7 es before-the-loop en la tabla y over-the-loop en el texto. Modificación: definir operativamente los tres modos, reasignarlos fase por fase y flujo por flujo (los W no tienen modo declarado pese a AO-10) y eliminar «Sin supervisión»."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "Los once puntos del nivel científico están bien situados, pero en el formativo V3 exime de verificar referencias (contra F2, C4 y V-1), V5 libera los datos personales, C8 anula la evaluación de impacto y el muestreo del 20 % y la justificación metodológica no son bloqueantes. Modificación: corregir V3, V5 y C8 y fijar puntos de validación explícitos y bloqueantes en F1, F4 y F5."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts con clases, defectos DF-1 a DF-7 y trece campos permite una reconstrucción razonable, pero no acredita que la verificación ocurriera (límite 6), no fija formato, plazo ni responsable de conservación en el nivel formativo y el acta, los registros y el control de versiones no tienen estándar. Modificación: añadir una evidencia de verificación (cita o página de la fuente por referencia, defensa oral sobre el registro) y una tabla de conservación por tipo de evidencia."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El expediente afirma que el Art. 31 ancla la investigación formativa, pero no transcribe su texto ni contrasta exigencia por exigencia, de modo que la compatibilidad queda enunciada más que demostrada. Modificación: matriz Art. 31 (y Art. 38) frente a fases, productos y evaluación del trabajo de integración curricular."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "F4, V-4 y AO-04 son exigentes, pero V5 permite introducir datos personales en cualquier herramienta con solo mencionarlo, C8 declara que nunca se exige la evaluación de impacto y no existe ninguna realizada. Modificación: eliminar V5 y C8, exigir base de legitimación y evaluación de impacto como condición previa y bloqueante, y regular transferencias internacionales, encargo de tratamiento, anonimización y plazos de supresión."
+  },
+  "S3": {
+   "puntuacion": 2,
+   "justificacion": "Los trece campos son amplios, pero V7 establece que la IA figura como coautora y comparte responsabilidad, lo que contradice frontalmente a COPE y Elsevier y a C9, C13 y la verificación C15; V3 además exime de verificar referencias. Modificación: invertir V7 y V3 y añadir una tabla de correspondencia entre cada exigencia de COPE y Elsevier y los campos de la declaración."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "No se identifica ningún modelo, criterio, estándar o indicador del CACES ni qué evidencia del protocolo lo alimentaría; solo se constata que esos modelos no mencionan la IA. Modificación: matriz de evidencias del protocolo frente a criterios e indicadores vigentes del CACES, o retirar la pretensión."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "El análisis normativo (5 elementos de aplicación directa, 5 con instructivo, 1 reforma para tipificar el uso no declarado) indica que no se requiere reforma mayor, pero quedan la reforma pendiente, el peso de la rúbrica, un vacío institucional y una sola universidad analizada. Modificación: ruta de adopción con instructivo, actos requeridos, régimen transitorio sin sanción por lo no tipificado y piloto."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga no se ha medido (límite 10) y el tutor acumula acuerdo, aprobación, muestreo de referencias, nueve verificaciones de declaración, dieciséis de cotejo y una rúbrica de ocho criterios por estudiante. Modificación: estimar horas por tesista en un piloto, fusionar V1–V9, la lista de cotejo y la rúbrica en un solo instrumento y graduar el control según el riesgo, con reconocimiento en la distributividad docente."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "La contratabilidad desde Ecuador se verificó en una sola de nueve herramientas cribadas, no se informan costos ni planes, cuatro tienen restricción de insumo y no queda ninguna admisible para análisis de datos ni evaluada para redacción (F6). Modificación: reportar para cada herramienta autorizada plan, costo, vía de contratación y condiciones de acceso gratuito (D6), coherentes con AO-06."
+  },
+  "I4": {
+   "puntuacion": 3,
+   "justificacion": "Existe un comité de ética en seres humanos con competencia amplia sobre investigación con personas y sus datos, pero no menciona la IA, el comité de ética en IA no está constituido y la tabla normativa solo recoge el Comité de Bioética limitado a salud. Modificación: acto del órgano competente que atribuya la función al comité existente, con perfil técnico, procedimiento y plazos, y corregir F4 para que no invoque un órgano inexistente."
+  }
+ },
+ "abiertas": {
+  "A1": "No son pertinentes, tal como están redactadas, las prohibiciones de corrección ortográfica, formato de citas, traducción de resúmenes, búsqueda de literatura y consulta de definiciones como usos inaceptables: son apoyos de bajo riesgo, imposibles de fiscalizar y útiles para estudiantes con menos recursos, y prohibirlos empujaría al uso oculto mientras el fraude real queda como «Limitado». Parece un intercambio de filas, pero debe corregirse antes de cualquier uso.",
+  "A2": "1) Filas Inaceptable y Limitado cruzadas frente a F1, F2, F5, F6 y el campo C2. 2) Rótulos de F3 y F4 cruzados; F6 reabre la delimitación del problema. 3) Modos: F0 over-the-loop siendo previo; F1 y F5 «Sin supervisión» con aprobación del tutor; F2 before-the-loop cuando la verificación es posterior; F7 before en la tabla y over en el texto. 4) V3, V5 y V7 contradicen F2, F4, V-1, C4, C9, C13 y C15; C8 contradice F4 y V-4. 5) F6 y el perfil P-A contemplan el borrador propio como insumo, pero se prohíbe en las cuatro herramientas con K1 y T5 no es evaluable, así que no queda herramienta demostradamente admisible para la edición. 6) La compuerta V-4 bloquea el análisis de datos, pero F5 admite que la IA «ejecuta o asiste el análisis» y la capa 1 lo permite como riesgo alto. 7) Menor: AO-15 habla de un «décimo campo» y la guía tiene trece; la tabla de capa 0 no muestra la K2 no determinada de Elicit y Perplexity.",
+  "A3": "LOPDP: el art. 42 y el principio de conservación; V5 y C8 los contradicen, no hay evaluación de impacto y falta tratar base de legitimación y transferencia internacional (contrastar con las disposiciones de la LOPDP sobre legitimación, datos sensibles y transferencias). COPE y Elsevier: ambas excluyen la autoría de la IA y exigen responsabilidad humana; V7 lo contradice. CACES: no se contrasta con ningún criterio o indicador del modelo de evaluación vigente. RRA del CES Art. 31: falta el contraste textual. Iniciativa 21 de la Estrategia de IA (R.O. 206): explicabilidad y mitigación de sesgos no se operacionalizan.",
+  "A4": "Impiden la adopción: falta de acto que atribuya competencia sobre IA a un órgano de ética (resolución del órgano colegiado superior que amplíe el comité existente); uso no declarado sin tipificar (reforma del reglamento, Art. 14 citado en C12); peso de la rúbrica sin decidir (instructivo); ninguna evaluación de impacto (realizarla antes de adoptar); carga tutorial sin medir ni reconocer (piloto y asignación de horas); acceso institucional a herramientas no verificado (estudio de contratación y presupuesto).",
+  "A5": "Fortaleza principal: la trazabilidad graduada por clase de prompt y riesgo, con defectos en vocabulario cerrado, y la honestidad de la compuerta V-4 y de los límites declarados. Limitación principal: el texto sometido a juicio tiene contradicciones de fondo (categorías cruzadas, V3, V5, V7, C8, modos de supervisión) que lo hacen inaplicable tal como está, sumadas a la ausencia de pilotaje y a que no se acredita que la verificación humana ocurra. Desde el diseño de cursos, además, falta vincular la verificación con actividades de aprendizaje y evaluación oral o en proceso.",
+  "A6": "Eliminaría la asignación de un modo de supervisión (HCAI) a cada fase como columna separada: hoy es inconsistente, no cambia ninguna decisión que no esté ya en las columnas «verifica» y «decide» y en los puntos bloqueantes, y añade carga conceptual a tutores y estudiantes. Si se conserva, debe derivarse de reglas explícitas ligadas al riesgo."
+ }
+}

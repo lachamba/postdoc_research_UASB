@@ -1,0 +1,105 @@
+{
+ "global": {
+  "S-CVI/Ave (promedio de los I-CVI)": 0.1833,
+  "S-CVI/UA (proporción de ítems con acuerdo unánime)": 0.0625,
+  "Ítems por debajo del umbral": 14,
+  "Ítems problemáticos": "P2, P4, C1, C2, C3, C4, S1, S2, S3, S4, I1, I2, I3, I4",
+  "W de Kendall": 0.8168,
+  "Jueces": 15,
+  "Ítems": 16,
+  "Valor p de permutación": 9.99990000099999e-06,
+  "Permutaciones": 100000,
+  "Semilla": 20260927,
+  "Umbral adoptado (D07)": 0.7,
+  "Alfa": 0.05,
+  "Alcanza el umbral": "Sí",
+  "Concordancia significativa": "Sí",
+  "Unidad de la concordancia": "ordenamiento de los 16 ítems, no nivel absoluto"
+ },
+ "modelo:H": {
+  "n": 5,
+  "media": 2.825,
+  "% pertinente": 0.25,
+  "W": 0.9201,
+  "p": 4.999750012499375e-05
+ },
+ "modelo:O": {
+  "n": 5,
+  "media": 2.925,
+  "% pertinente": 0.188,
+  "W": 0.8762,
+  "p": 4.999750012499375e-05
+ },
+ "modelo:S": {
+  "n": 5,
+  "media": 2.75,
+  "% pertinente": 0.113,
+  "W": 0.9598,
+  "p": 4.999750012499375e-05
+ },
+ "perfil:E1": {
+  "n": 3,
+  "media": 2.833,
+  "% pertinente": 0.167,
+  "W": 0.7776,
+  "p": 4.999750012499375e-05
+ },
+ "perfil:E2": {
+  "n": 3,
+  "media": 2.771,
+  "% pertinente": 0.146,
+  "W": 0.8236,
+  "p": 4.999750012499375e-05
+ },
+ "perfil:E3": {
+  "n": 3,
+  "media": 2.896,
+  "% pertinente": 0.229,
+  "W": 0.8723,
+  "p": 4.999750012499375e-05
+ },
+ "perfil:E4": {
+  "n": 3,
+  "media": 2.812,
+  "% pertinente": 0.188,
+  "W": 0.8762,
+  "p": 4.999750012499375e-05
+ },
+ "perfil:E5": {
+  "n": 3,
+  "media": 2.854,
+  "% pertinente": 0.188,
+  "W": 0.8769,
+  "p": 4.999750012499375e-05
+ },
+ "control": {
+  "media manipulados auténtico": 2.64,
+  "media manipulados control": 2.0,
+  "media no manipulados auténtico": 2.8,
+  "media no manipulados control": 2.764,
+  "dif por ítem": {
+   "P1": 0.0,
+   "P2": -1.0,
+   "P3": 0.2,
+   "P4": -1.0,
+   "C1": -1.0,
+   "C2": -0.2,
+   "C3": -0.4,
+   "C4": 0.0,
+   "S1": 0.0,
+   "S2": 0.0,
+   "S3": -1.0,
+   "S4": 0.0,
+   "I1": 0.0,
+   "I2": 0.0,
+   "I3": 0.0,
+   "I4": 0.8
+  },
+  "juicios manipulados que bajan": 16,
+  "de": 25,
+  "pertinentes en control": 0,
+  "pertinentes en auténtico": 0,
+  "no manipulados que bajan": 7,
+  "de_no": 55
+ }
+}

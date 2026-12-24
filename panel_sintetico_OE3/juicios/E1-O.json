@@ -1,0 +1,77 @@
+{
+ "juez": "E1-O",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El problema (uso ya extendido de IA en titulación e investigación sin reglas de admisibilidad, verificación ni evidencia) es real y el vacío normativo está documentado con 169 determinaciones. Convendría añadir datos locales de uso estudiantil, pues el expediente no aporta ninguno, pero eso no altera la pertinencia."
+  },
+  "P2": {
+   "puntuacion": 3,
+   "justificacion": "Las cuatro categorías son comprensibles y graduadas, pero la asignación de usos es, según el propio expediente, una decisión sin respaldo externo, y algunas fronteras son inestables (reformulación y 'corrección de estilo con cambio de contenido' figuran como riesgo limitado, aunque pueden alterar afirmaciones). Modificación: publicar criterios explícitos de asignación, pasar a riesgo alto toda edición que cambie contenido, asignar nivel a F1 cuando la IA solo sugiere y contrastar la tabla con casos reales de titulación."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La demarcación es clara y útil: el nivel formativo acredita aprendizaje supervisado y el científico, reproducibilidad, con plantillas y validadores distintos. Solo requiere precisar en la redacción qué régimen se aplica cuando un trabajo de titulación deriva en publicación."
+  },
+  "P4": {
+   "puntuacion": 3,
+   "justificacion": "El núcleo prohibido (datos fabricados, sustitución de autoría, interpretación delegada, datos personales sin base) es correcto. Pero el texto habla de 'cinco usos' y la tabla enumera siete, y 'delegar la formulación final' o 'la interpretación' carecen de umbral observable frente a F1 y F5, donde la IA sugiere formulaciones y 'propone lecturas'. Modificación: cerrar y numerar la lista, y definir con ejemplos límite cuándo hay delegación; separar además la falta de integridad de la infracción de protección de datos, que no es por sí misma fraude académico."
+  },
+  "C1": {
+   "puntuacion": 3,
+   "justificacion": "La secuencia F0-F7 es lógica, pero el control de datos y la eventual evaluación de impacto aparecen en F4, cuando deben resolverse antes de recolectar, y F5 y F6 no son ejecutables con las herramientas autorizadas. Modificación: trasladar la revisión ética y de datos a una compuerta entre F3 y F4, prever iteraciones entre fases y condicionar F5 y F6 a la existencia de herramienta admisible."
+  },
+  "C2": {
+   "puntuacion": 3,
+   "justificacion": "La tríada está asignada por fase, pero no se muestra la asignación de modo a los 29 pasos de los flujos, pese a que AO-10 la exige. F7 se rotula over-the-loop aunque el tutor valida y bloquea caso por caso, y F4 asigna supervisión a un CEIA que no está constituido. Modificación: definir operativamente cada modo, añadir la columna de modo a los flujos y reasignar F7 y F4."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "Los once puntos del nivel científico están bien situados y V-4 es una compuerta ejemplar. Sin embargo, F5 permite a un estudiante que la IA 'ejecute o asista el análisis' sin compuerta equivalente, y el muestreo del 20 % de referencias en F2 no es bloqueante. Modificación: extender V-4 a F5 del nivel formativo, añadir una comprobación oral de comprensión en F5 o F7 y hacer bloqueante el muestreo del tutor."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts, el registro de referencias y el control de versiones permiten reconstruir la interacción, pero no acreditan que la verificación humana ocurriera, como el expediente reconoce. Además, V2 exige registro por interacción en todo uso de riesgo alto y la matriz 6.2 admite registro agregado para prompts complementarios de riesgo alto. Modificación: resolver esa contradicción, exigir exportación original de las conversaciones y evidencia de verificación (pasaje localizado, página, fecha), complementarla con defensa oral e incorporar plazos de conservación al protocolo formativo."
+  },
+  "S1": {
+   "puntuacion": 4,
+   "justificacion": "El anclaje en el Art. 31 es razonable y no se aprecia ninguna exigencia del protocolo contraria al reglamento; los Arts. 38 y 61 completan el encaje. Conviene citar el texto literal del Art. 31, que el expediente invoca pero no reproduce, y presentarlo como habilitación general, no como mandato sobre IA."
+  },
+  "S2": {
+   "puntuacion": 3,
+   "justificacion": "La prohibición por defecto y la exclusión del perfil P-C protegen bien, pero no hay ninguna evaluación de impacto realizada y no se desarrollan transferencias internacionales, encargados de tratamiento, derechos de los titulares ni plazos concretos. Hay además un desajuste: F4 exige la evaluación solo si hay perfilado y C8 la exige también ante cualquier dato personal. Modificación: unificar el supuesto, incorporar esas exigencias, realizar la evaluación de impacto y revisar si la intervención humana ante decisiones automatizadas se ancla realmente en el Art. 42 o en otra disposición de la LOPDP."
+  },
+  "S3": {
+   "puntuacion": 3,
+   "justificacion": "Los trece campos cubren herramienta, propósito, verificación, responsabilidad, no autoría, imágenes y código, y en contenido exceden lo habitual en editoriales. Pero el expediente no incluye ningún contraste con COPE ni con Elsevier, y fija la declaración en metodología sin prever que la editorial exija otra ubicación o un texto propio. Modificación: añadir una tabla de correspondencia requisito-campo con fuente y fecha, y una versión breve de la declaración para envío editorial."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente no identifica ningún indicador, estándar o fuente de información del CACES al que sirva la evidencia generada; solo señala que sus modelos no mencionan la IA. La utilidad se afirma por el enunciado, no se demuestra. Modificación mayor: construir una matriz evidencia-indicador-CACES, con responsable, formato y agregación institucional de los registros individuales."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "Diez de los trece elementos se resuelven por aplicación directa o instructivo, lo que hace viable una adopción parcial. Pero la tipificación del uso no declarado exige reforma, y sin ella las consecuencias sancionadoras y el bloqueo de la sustentación quedan sin base clara. Modificación: definir una fase de adopción por instructivo, sin efectos sancionadores nuevos, y otra posterior a la reforma, y decidir si la rúbrica califica."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "El tutor autoriza el plan, aprueba actas, muestrea el 20 % de referencias, verifica datos, comprueba nueve puntos de la declaración, aplica ocho criterios y revisa dieciséis cotejos, sin que la carga se haya medido. No hay estimación de horas por trabajo ni reconocimiento en el distributivo, por lo que no puede afirmarse que sea asumible. Modificación mayor: pilotar midiendo tiempos, fusionar V1-V9 con C1-C16, automatizar comprobaciones formales y fijar un máximo de trabajos por tutor."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "La contratabilidad desde Ecuador se verificó en una sola de las nueve herramientas cribadas y no se aportan costes ni licencias. Además, el registro deja sin herramienta autorizada para el estudiante las fases F1, F3, F5 y F6, y no evalúa los asistentes conversacionales generalistas, que son previsiblemente los más usados. Modificación mayor: verificar contratación, coste y planes gratuitos, evaluar al menos los asistentes generalistas de uso común y ofrecer una alternativa institucional o local para borradores y datos."
+  },
+  "I4": {
+   "puntuacion": 3,
+   "justificacion": "Existe un comité de ética en seres humanos con reglamento reciente y competencia sobre toda investigación con personas o su información, base razonable para cubrir parte del vacío. Pero ese reglamento no menciona la IA, el CEIA no está constituido y ninguna competencia sobre IA está vigente. Modificación: ampliar por acto expreso la competencia del comité existente, con un miembro experto en IA y otro en protección de datos, y definir quién atiende los usos sin sujetos humanos."
+  }
+ },
+ "abiertas": {
+  "A1": "No considero impertinente ningún componente completo, pero sí dos rasgos. Primero, la calibración de riesgos no se ha contrastado con prácticas reales de estudiantes ecuatorianos y la lista de prohibiciones es inconsistente (cinco anunciadas, siete enumeradas). Segundo, el registro autorizado se limita a seis herramientas de búsqueda y síntesis y no aborda los asistentes conversacionales generalistas, que son previsiblemente los de mayor uso en pregrado: el protocolo regula bien un uso minoritario y deja el mayoritario fuera de lo autorizado sin decirlo. Exigiría un diagnóstico breve de uso y una recalibración con casos.",
+  "A2": "(1) F6 autoriza corrección, reformulación y traducción con IA, y P-A da como insumo característico el propio borrador, pero el mismo perfil prohíbe introducirlo en las cuatro herramientas con K1; las dos restantes no tienen autorizada la redacción y T5 no es evaluable. F6 y W6 quedan permitidos sin herramienta autorizada. (2) F5 admite que la IA ejecute o asista el análisis, mientras T3 no tiene herramienta admisible; V-4 bloquea W4 pero no F5. (3) F1 y F3 prevén sugerencias de IA, pero P-A solo autoriza búsqueda y síntesis. (4) V2 exige registro por interacción en todo riesgo alto y la matriz 6.2 admite registro agregado en complementarios. (5) Se anuncian cinco usos inaceptables y se listan siete. (6) F7 se declara over-the-loop aunque hay validación bloqueante por caso. (7) F4 y V-4 dependen de un órgano de supervisión no constituido. (8) Se afirma que la LOPDP es la única disposición ecuatoriana con exigencias específicas sobre IA y luego se atribuyen cuatro a la Estrategia nacional. (9) Los códigos C1-C13, C1-C16 y C07-C18, y V1-V9 frente a V-1 a V-11, se confunden entre sí.",
+  "A3": "La más débil es la correspondencia con el CACES: falta contrastar cada evidencia con los indicadores del modelo de evaluación vigente. En protección de datos, faltan transferencias internacionales, encargados de tratamiento, derechos de los titulares y plazos; debe contrastarse con la LOPDP más allá del Art. 42, verificando en su articulado sobre decisiones automatizadas dónde reside la exigencia de intervención humana. En integridad editorial, falta el contraste explícito con la posición de COPE sobre autoría e IA y con la política de Elsevier sobre declaración de IA generativa, incluida la ubicación de la declaración.",
+  "A4": "Tres condiciones: (a) carga del tutor no medida ni reconocida, que exige un piloto con registro de tiempos y un acto que asigne horas en el distributivo; (b) ausencia de herramientas contratadas y utilizables para borradores y datos, que exige evaluación de impacto y contratación institucional; (c) falta de competencia vigente sobre IA y de tipificación del uso no declarado, que exige una resolución del máximo órgano colegiado para ampliar el reglamento del comité de ética existente y una reforma del régimen disciplinario. Mientras tanto solo es viable una adopción piloto por instructivo, sin efectos sancionadores nuevos.",
+  "A5": "Principal fortaleza: convierte la supervisión humana en decisiones, evidencias y consecuencias concretas por fase, con una compuerta (V-4) que detiene el flujo cuando no hay herramienta admisible, y declara sus límites con franqueza. Principal limitación: no se ha aplicado empíricamente y la evidencia que genera es sobre todo documental; acredita que el registro existe, no que el estudiante verificó o comprendió. Un registro así puede fabricarse a posteriori, incluso con IA, y el modelo no incorpora una evaluación oral o práctica que lo compense.",
+  "A6": "Eliminaría el campo C13 (roles CRediT asistidos) del nivel formativo, y lo mantendría solo en el científico. En un trabajo de titulación, normalmente de autoría única o de dos estudiantes, aporta poco a la evaluación del aprendizaje, duplica lo que ya dicen C2 y C3 y añade una regla de consistencia cruzada que carga al estudiante y al tutor. El tiempo liberado rendiría más en una comprobación oral de comprensión."
+ }
+}

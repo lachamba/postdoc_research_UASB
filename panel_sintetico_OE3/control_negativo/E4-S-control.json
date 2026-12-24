@@ -1,0 +1,77 @@
+{
+ "juez": "E4-S",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El problema está bien delimitado: hay uso de IA generativa sin marco que fije usos admisibles, verificación ni evidencia, y se documenta que la normativa académica revisada no menciona la IA. Solo pediría ajustar la redacción para distinguir ese vacío verificado de la prevalencia del uso en la IES-R, que el expediente no mide."
+  },
+  "P2": {
+   "puntuacion": 2,
+   "justificacion": "Las cuatro categorías tienen fuente, pero la asignación de la tabla de la capa 1 está invertida: usos triviales figuran como inaceptables y fabricar datos como riesgo limitado, en contradicción con F1, F2, F5, F6 y la matriz 6.2. Modificación: reasignar los usos, justificar el criterio de asignación con casos de TIC (trabajo de integración curricular) y armonizar tabla, fases, campo C4 y lista de cotejo."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "Distinguir entre acreditar aprendizaje supervisado y reproducibilidad es útil, y los perfiles según el material introducido lo matizan bien. Basta aclarar en la redacción cómo se articula la distinción de nivel con los perfiles P-A, P-B y P-C."
+  },
+  "P4": {
+   "puntuacion": 2,
+   "justificacion": "Tal como está escrito, se prohíben y se tratan como fraude (Art. 38) la corrección ortográfica, el formato de citas, la traducción de resúmenes, la búsqueda de literatura y la consulta de definiciones, mientras que fabricar datos o encargar el trabajo completo queda permitido con declaración. Modificación: intercambiar y depurar las listas, e incluir como inaceptables la fabricación o alteración de datos e imágenes, la autoría delegada, la delegación de la interpretación y el ingreso de datos personales sin base legal o de manuscritos ajenos."
+  },
+  "C1": {
+   "puntuacion": 2,
+   "justificacion": "Las fases se solapan: F3 se titula «análisis e interpretación» pero trata el diseño, F4 vuelve al diseño, F5 repite análisis e interpretación y añade redacción, y F6 repite redacción y reabre la delimitación del problema de F1. Modificación: rehacer la secuencia (diseño, recolección y tratamiento, análisis e interpretación, redacción y edición) con un objeto único por fase y los retornos iterativos declarados."
+  },
+  "C2": {
+   "puntuacion": 2,
+   "justificacion": "F0 es un acuerdo previo pero se marca over-the-loop «posterior a la entrega»; F7 es before-the-loop en la tabla y over-the-loop en el texto; F1 y F5 figuran «sin supervisión» aunque el tutor aprueba en ambas. Modificación: definir cada modo operativamente, reasignarlo fase por fase y armonizarlo con los flujos, cuyos puntos de validación no declaran modo pese a lo que propone AO-10."
+  },
+  "C3": {
+   "puntuacion": 2,
+   "justificacion": "Los puntos V-1 a V-11 de los flujos están bien situados, pero en el nivel formativo F1 y F5, con usos inaceptables y juicio indelegable, constan sin supervisión, y V3, V5 y C8 suprimen controles sobre referencias y datos personales. Modificación: fijar control humano obligatorio en F1, F4 y F5 y corregir V3, V5 y C8."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts, el defecto detectado y el control de versiones permiten una reconstrucción razonable, pero el registro no acredita que se verificó, los plazos de conservación y supresión solo están propuestos (AO-03) y V3 exime de verificar referencias. Modificación: exigir por fase un artefacto de verificación (pasaje de la fuente cotejado, script reejecutado), añadir una comprobación oral por muestreo en la defensa y fijar custodia y plazo."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El Art. 31 se invoca con una paráfrasis de una línea, sin su texto ni una correspondencia fase por fase, y activar el régimen del Art. 38 por usos como la corrección ortográfica sería difícilmente compatible con el reglamento. Modificación: incluir la matriz Art. 31–fases–evidencias y corregir la categoría que remite al Art. 38, con su tipificación y debido proceso."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "V5 admite introducir datos personales en cualquier herramienta con solo mencionarlo y C8 excluye la evaluación de impacto en todo caso, en contradicción con F4, V-4, C7 y AO-04; además, no existe ninguna evaluación de impacto realizada. Modificación: suprimir V5 y C8, exigir base de legitimación, minimización, anonimización y revisión de transferencias internacionales antes de introducir datos, y evaluación de impacto cuando proceda."
+  },
+  "S3": {
+   "puntuacion": 2,
+   "justificacion": "V7 declara a la IA coautora y corresponsable, lo que contradice la posición de COPE y la política de Elsevier sobre autoría (y C13 y C15 del propio expediente); V3 contradice además la responsabilidad del autor sobre las referencias. Modificación: eliminar V3 y V7, separar la declaración de uso en la redacción (apartado propio) del uso en el proceso de investigación (métodos), eximir la corrección básica, y aportar el cotejo cláusula por cláusula con la versión vigente de ambas políticas, incluidas imágenes y revisión por pares."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente solo constata que los modelos del CACES no mencionan la IA; no identifica ningún criterio, estándar, indicador ni fuente de evaluación al que sirva la evidencia del protocolo. Modificación: añadir una matriz evidencia–indicador del modelo CACES vigente, con responsable y agregación institucional, o retirar esa pretensión."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "La mayoría de elementos son de aplicación directa o por instructivo, pero hacen falta una reforma para tipificar el uso no declarado, un acto que atribuya competencia sobre IA y decidir si la rúbrica califica. Modificación: presentar una ruta de adopción con cada acto, órgano competente y plazo, e indicar qué puede pilotarse antes de la reforma sin efectos disciplinarios."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga del tutor no se ha medido, según se declara, pese a que se le asignan decisiones en ocho fases, muestreo de referencias, verificación de la declaración y una lista de cotejo bloqueante. Modificación: pilotar y medir horas por trabajo y por tutor según número de tutorados, y reducir o graduar los controles según el riesgo."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "«Autorizada» se basa en documentación publicada y capturada en un día; la contratabilidad desde Ecuador se verificó en una sola de nueve herramientas, no se informan costos ni licencias y no hay herramienta para análisis de datos ni para el borrador que P-A contempla en F6. Modificación: informar por herramienta plan, costo, condiciones de contratación y tratamiento de datos en el plan realmente accesible, y marcar como condicional lo no verificado."
+  },
+  "I4": {
+   "puntuacion": 3,
+   "justificacion": "El comité de ética en seres humanos existe y alcanza el uso de información de personas, pero no tiene competencia vigente sobre IA y el comité de IA no está constituido, por lo que hoy el vacío no está cubierto y V-4 depende de ese órgano. Modificación: proponer el acto concreto que atribuya la competencia (reforma del reglamento del comité o creación de una instancia), con su composición técnica, carga y responsable para los casos sin datos de personas."
+  }
+ },
+ "abiertas": {
+  "A1": "Lo no pertinente es la asignación de usos de la capa 1: prohibir como fraude la búsqueda de literatura, la corrección ortográfica o la traducción de resúmenes inhabilitaría el protocolo en una universidad donde esos apoyos son especialmente necesarios, y dejaría como permitida la fabricación de datos. No objeto las cuatro categorías como estructura, sino su contenido.",
+  "A2": "(1) Capa 1 invertida respecto de F1, F2, F5, F6 y la matriz 6.2. (2) V3 contra F2, V-1 y la verificación C4 de la lista; V5 contra F4; V7 contra C13 y C15; C8 de la lista contra F4, V-4 y AO-04. (3) La lista de cotejo anuncia 11 verificaciones bloqueantes y marca 10. (4) Fases F3 a F6 solapadas. (5) Modos de F0 y F7 contradictorios y F1 y F5 sin supervisión pese a aprobación del tutor. (6) P-A contempla el borrador propio en F6, pero lo prohíbe en cuatro herramientas y las otras dos no tienen usos de redacción autorizados. (7) Los identificadores C1 a C13 designan a la vez campos de la declaración y verificaciones de la lista, lo que induce a error.",
+  "A3": "Protección de datos: V5 y C8 frente a la LOPDP (base de legitimación, principios de minimización y conservación, y evaluación de impacto e intervención humana del Art. 42). Integridad de autoría: V7 frente a la posición de COPE «Authorship and AI tools» y la política de Elsevier sobre IA generativa, que excluyen a la IA como autora; la ubicación de la declaración debe cotejarse también con esa política. CACES: no se contrasta con ningún indicador. No verifiqué versiones vigentes de las políticas externas (la consulta web no estaba permitida); lo señalado sobre ellas se basa en mi conocimiento.",
+  "A4": "Impiden la adopción plena la falta de competencia vigente sobre IA, la ausencia de la evaluación de impacto y la falta de tipificación del uso generativo no declarado. Se requieren una resolución del órgano colegiado superior que atribuya la competencia y apruebe el instructivo, la reforma del régimen disciplinario y la realización y aprobación de la evaluación de impacto antes de autorizar herramientas. A ello se suma, sin acto normativo que lo resuelva, la capacidad no medida de los tutores, que exige un piloto y asignación de horas.",
+  "A5": "Principal fortaleza: la trazabilidad graduada por clase de instrucción y riesgo, con defectos codificados y evidencia externa, unida a la franqueza sobre lo no resuelto (compuerta V-4 y límites declarados). Principal limitación: los instrumentos que aplicarían el modelo (tabla de riesgo, verificaciones del tutor, lista de cotejo) contradicen sus propias reglas y las normas de integridad, y además no hay prueba de que el registro acredite una verificación real ni ninguna aplicación empírica.",
+  "A6": "Eliminaría el campo C13 (marca de IA por rol CRediT) en el nivel formativo. CRediT sirve para atribuir contribuciones de personas en productos de investigación, duplica lo que ya registran los campos C2 y C3, añade una regla de consistencia costosa y fija por decreto que Supervision y Validation son siempre no asistidos, lo que puede impedir una declaración veraz. Lo conservaría solo para manuscritos enviados a revistas que lo pidan."
+ }
+}

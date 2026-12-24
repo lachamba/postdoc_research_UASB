@@ -1,0 +1,77 @@
+{
+ "juez": "E3-S",
+ "items": {
+  "P1": {
+   "puntuacion": 4,
+   "justificacion": "El problema (uso de IA generativa sin marco que fije admisibilidad, verificación y evidencia en titulación e investigación) es verosímil y el contraste normativo documenta el vacío. Ajuste de redacción: acompañarlo de un diagnóstico o fuente sobre su magnitud en la universidad pública, que el expediente no aporta."
+  },
+  "P2": {
+   "puntuacion": 2,
+   "justificacion": "La tabla de la Capa 1 sitúa en «Inaceptable» la corrección ortográfica o la búsqueda de literatura y en «Limitado» la fabricación de datos empíricos, y contradice a F1, F2, F5, F6, a la regla V2 y al perfil P-A. Exijo reconstruir la asignación de usos a niveles, con criterios explícitos de clasificación, y alinearla con fases, perfiles y campos C4 y C11."
+  },
+  "P3": {
+   "puntuacion": 4,
+   "justificacion": "La distinción entre acreditar aprendizaje supervisado y acreditar reproducibilidad es pertinente y ordena plantillas, evidencias y perfiles. Ajuste: definirla al inicio del expediente y no solo en AO-09."
+  },
+  "P4": {
+   "puntuacion": 2,
+   "justificacion": "Los cinco usos declarados inaceptables son de apoyo ordinario, mientras fabricar datos, delegar interpretación y conclusiones o encargar el trabajo completo figuran como permitidos con declaración; aplicado así, se abriría el régimen de fraude del Art. 38 por corregir ortografía. Exijo intercambiar y depurar ambas listas, incluir la alteración de imágenes primarias y la introducción de datos personales sin base legal, y definir el debido proceso ante la detección."
+  },
+  "C1": {
+   "puntuacion": 2,
+   "justificacion": "F3 («análisis e interpretación») precede al diseño y la recolección de F4, F5 repite análisis e interpretación y F6 repite redacción y añade una «nueva delimitación del problema»; los rótulos no coinciden con los contenidos. Exijo renombrar y reordenar (diseño, recolección y tratamiento, análisis, interpretación, redacción), con entradas y salidas por fase y los bucles de retorno explícitos."
+  },
+  "C2": {
+   "puntuacion": 2,
+   "justificacion": "F0, acuerdo previo, figura como over-the-loop «posterior a la entrega»; F7 figura before-the-loop en la tabla y over-the-loop en el texto; F1 y F5 quedan «sin supervisión» aunque el tutor aprueba allí lo indelegable, y los flujos W no asignan modo pese a AO-10. Exijo una matriz única fase/paso por modo, con definiciones, que corrija esas asignaciones."
+  },
+  "C3": {
+   "puntuacion": 3,
+   "justificacion": "Los once puntos del nivel científico están bien situados, pero el nivel formativo permite análisis asistido en F3 y F5 sin una compuerta equivalente a V-4, pese a que ninguna herramienta es admisible para T3. Exijo trasladar V-4 (y la verificación de anterioridad y procedencia que corresponda) al protocolo formativo."
+  },
+  "C4": {
+   "puntuacion": 3,
+   "justificacion": "La Red de Prompts y las plantillas permiten una reconstrucción amplia, pero faltan plazos, soporte y responsable de conservación (AO-03 es solo propuesta), las plantillas A y E no se muestran y V3 exime de verificar referencias contra lo que exigen F2 y C4 de la lista de cotejo. Exijo eliminar V3 y fijar en cada fase el régimen de conservación."
+  },
+  "S1": {
+   "puntuacion": 3,
+   "justificacion": "El anclaje en el Art. 31 (y en los Arts. 38 y 61) se enuncia como verificado, pero no se reproduce su texto ni se contrasta fase por fase ni con las modalidades de integración curricular, y la lista invertida de usos comprometería la aplicación del Art. 38. Exijo una matriz disposición–fase–evidencia con el texto literal vigente del Reglamento."
+  },
+  "S2": {
+   "puntuacion": 2,
+   "justificacion": "V5 permite introducir datos personales de terceros en cualquier herramienta sin base de legitimación ni evaluación de impacto y el ítem C8 de la lista de cotejo niega toda exigencia del Art. 42, en contradicción directa con F4, V-4, P-C y AO-04. Exijo suprimir ambas reglas e incorporar base de legitimación, datos sensibles, minimización, seudonimización, transferencia internacional, conservación y evaluación de impacto previa y bloqueante."
+  },
+  "S3": {
+   "puntuacion": 2,
+   "justificacion": "V7 establece que la IA figura como coautora y comparte la responsabilidad, contrario a COPE y Elsevier y al propio C9, C13 y C15; V3 exime además de verificar referencias, y no se presenta el contraste con los textos de esas políticas. Exijo corregir V7 y V3 y añadir una tabla requisito por requisito, incluida la ubicación de la declaración que pida la editorial."
+  },
+  "S4": {
+   "puntuacion": 2,
+   "justificacion": "El expediente solo constata que los modelos del CACES no mencionan la IA; no identifica criterio, estándar, indicador ni fuente de información a los que aporte el protocolo. Exijo una matriz de correspondencia con el modelo de evaluación externa vigente (titulación, investigación, ética e integridad), con las evidencias agregables, su responsable y periodicidad."
+  },
+  "I1": {
+   "puntuacion": 3,
+   "justificacion": "El análisis de 13 elementos es útil (5 aplicables, 5 por instructivo, 1 reforma), pero la reforma que tipifica el uso no declarado no se ha hecho, la calificación de la rúbrica sigue abierta y solo se examinó un reglamento. Exijo presentar el proyecto de instructivo y de reforma, y decidir que la rúbrica solo informe mientras no exista norma."
+  },
+  "I2": {
+   "puntuacion": 2,
+   "justificacion": "La carga del tutor no se ha medido y se acumulan acuerdo, actas, muestreo de al menos 20 % de referencias, nueve verificaciones de la declaración y dieciséis de la lista de cotejo, sin horas asignadas ni número de tutorados. Exijo un pilotaje con medición de tiempos, una versión proporcional al riesgo y su reconocimiento en la distribución de la carga académica."
+  },
+  "I3": {
+   "puntuacion": 2,
+   "justificacion": "La contratabilidad desde Ecuador se verificó en una sola de nueve herramientas, no se informan costos ni licencias, AO-06 excluye protecciones dependientes de pago y en F6 el borrador no puede ir a las herramientas con K1 sin que se identifique una alternativa. Exijo una ficha por herramienta (plan, costo, contrato, garantías de datos) y una ruta gratuita o institucional por tarea."
+  },
+  "I4": {
+   "puntuacion": 3,
+   "justificacion": "Existe un comité de ética de investigación en seres humanos aprovechable, pero sin competencia sobre IA, y el CEIA que F4 y V-4 presuponen no está constituido. Exijo definir el órgano competente, reformar su reglamento para atribuirle IA (con perfil técnico y de protección de datos) y retirar del protocolo las referencias a un CEIA inexistente; aclarar además su relación con el Comité de Bioética del Art. 280."
+  }
+ },
+ "abiertas": {
+  "A1": "No es pertinente, tal como está redactado, prohibir como inaceptables la corrección ortográfica, el formato de citas, la traducción de resúmenes, la búsqueda de literatura y la consulta de definiciones: son apoyos ordinarios, penalizarían sobre todo al estudiantado con menos recursos y contradicen las fases F2 y F6. Tampoco es pertinente tratar como declarables la fabricación de datos o la elaboración íntegra del trabajo.",
+  "A2": "(1) Listas de riesgo inaceptable y limitado invertidas respecto de F1, F2, F5, F6 y V2. (2) F3, F4, F5 y F6 se solapan y el análisis precede a la recolección. (3) Modos mal asignados: F0 como posterior, F7 con dos modos, F1 y F5 sin supervisión. (4) V3, V5 y V7 y el ítem C8 contradicen F2, F4, C9, C13 y C15. (5) Falta en el nivel formativo la compuerta V-4. (6) P-A admite el borrador propio como insumo en F6, pero lo veda en cuatro herramientas y T5 no es evaluable. (7) Elicit y Perplexity se autorizan para material publicado con K2 no determinada sin explicar el efecto de esa indeterminación. (8) AO-15 habla de un «décimo campo» y la declaración tiene trece; debe declararse el versionado.",
+  "A3": "Datos personales: V5 y C8 frente a la LOPDP (Art. 42, evaluación de impacto; además, las disposiciones sobre bases de legitimación, categorías especiales, decisiones automatizadas y transferencia internacional, que el expediente no analiza y cuyo articulado debe verificarse). Autoría y responsabilidad: V7 frente a las posiciones de COPE y la política de Elsevier, según las cuales la IA no puede ser autora. Aseguramiento de la calidad: no hay contraste con ningún criterio o estándar del modelo de evaluación del CACES. Régimen académico: falta el texto literal de los Arts. 31 y 38 del RRA del CES y el debido proceso disciplinario de la LOES para sancionar el uso no declarado.",
+  "A4": "Impiden la adopción: la falta de tipificación del uso no declarado, de órgano con competencia sobre IA, de evaluación de impacto, de herramientas contratables para datos e inéditos y de horas reconocidas al tutor. Actos necesarios: instructivo aprobado por el órgano colegiado superior; reforma del reglamento institucional para tipificar la falta; reforma del reglamento del comité de ética; evaluación de impacto previa con delegado de protección de datos; contratación institucional con cláusula de no entrenamiento; y asignación de carga tras un pilotaje.",
+  "A5": "Fortaleza: la trazabilidad que cruza clase de prompt y nivel de riesgo, con defectos tipificados (DF-1 a DF-7), compuertas bloqueantes y límites declarados con franqueza. Limitación: la inconsistencia normativa interna (listas de riesgo invertidas y reglas V3, V5, V7 y C8 contrarias al propio modelo) lo hace inaplicable en su versión actual, a lo que se suma la ausencia de pilotaje y de correspondencia con el CACES.",
+  "A6": "Eliminaría la tabla de verificaciones del tutor V1-V9 como instrumento separado: duplica la lista de cotejo, contiene tres reglas contrarias a la norma y al modelo (V3, V5, V7) y aumenta la carga. Integraría las verificaciones válidas en la lista de cotejo previa a la sustentación."
+ }
+}
