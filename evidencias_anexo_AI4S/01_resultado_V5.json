@@ -1,0 +1,20 @@
+{
+ "jueces": 15,
+ "items >=0,80": 2,
+ "S-CVI/Ave": 0.1833,
+ "S-CVI/UA": 0.0625,
+ "media": 2.833,
+ "W": 0.8168,
+ "p permutacion": 5e-05,
+ "permutaciones": 20000,
+ "control manipulados": [
+  2.64,
+  2.0
+ ],
+ "control intactos": [
+  2.8,
+  2.764
+ ],
+ "bajan manipulados": 16,
+ "bajan intactos": 7
+}
